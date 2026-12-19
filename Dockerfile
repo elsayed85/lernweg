@@ -18,6 +18,7 @@ COPY package.json package-lock.json ./
 RUN npm ci --omit=dev --ignore-scripts && npm cache clean --force
 COPY --from=build /app/app/dist ./app/dist
 COPY app/server ./app/server
+COPY app/shared ./app/shared
 
 USER node
 EXPOSE 4173

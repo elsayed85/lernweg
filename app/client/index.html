@@ -5,18 +5,23 @@
     <meta name="viewport" content="width=device-width,initial-scale=1" />
     <meta name="theme-color" content="#fafaf7" />
     <link rel="icon" href="./icon.svg" type="image/svg+xml" />
-    <link rel="preload" as="fetch" href="/api/course" crossorigin="anonymous" />
     <title>Lernweg · German study</title>
     <link rel="stylesheet" href="./loading.css" />
   </head>
   <body>
     <div id="root">
-      <div class="boot-frame" role="status" aria-label="Lernweg" aria-busy="true">
-        <b></b>
-        <section><i></i><b></b><i></i><span></span></section>
-        <div><i></i><i></i><i></i></div>
-        <span></span>
-        <div><i></i><i></i><i></i></div>
+      <div class="boot-guest" role="status" aria-label="Loading Lernweg" aria-busy="true">
+        <header><span class="boot-logo"></span><i></i><b></b></header>
+        <main>
+          <section class="boot-copy">
+            <i class="boot-kicker"></i>
+            <h1><span></span><span></span><span></span></h1>
+            <p><span></span><span></span><span></span></p>
+            <div><b></b><i></i></div>
+          </section>
+          <section class="boot-art"><i></i><span></span><b></b></section>
+        </main>
+        <section class="boot-benefits"><i></i><i></i><i></i></section>
       </div>
     </div>
     <script type="module" src="/src/main.tsx"></script>

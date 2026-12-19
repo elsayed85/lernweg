@@ -1,61 +1,192 @@
-.boot-frame {
-  width: min(1180px, 91%);
-  margin: 32px auto;
-  display: grid;
-  gap: 22px;
-  animation: appear 0.18s ease both;
+@font-face {
+  font-family: Geist;
+  src: url('./src/assets/geist.woff2') format('woff2');
+  font-display: swap;
 }
-.boot-frame i,
-.boot-frame b,
-.boot-frame span {
+:root {
+  color-scheme: light;
+  --boot-bg: #f7f9f6;
+  --boot-line: #e8ece9;
+  --boot-soft: #eff5f1;
+  --boot-fill: #eaf0ec;
+  --boot-fill-strong: #e0eae5;
+  --boot-art: #edf6f1;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  background: var(--boot-bg);
+  font-family: Geist, sans-serif;
+}
+.boot-guest {
+  width: min(1180px, calc(100% - 40px));
+  margin: auto;
+  animation: boot-appear 0.15s ease both;
+}
+.boot-guest i,
+.boot-guest b,
+.boot-guest span {
   display: block;
-  border-radius: 10px;
-  height: 18px;
-  background: #dfeae4;
 }
-.boot-frame b {
-  height: 32px;
-  width: 24%;
-  min-width: 150px;
-}
-.boot-frame section {
-  padding: 34px;
-  border-radius: 22px;
+.boot-guest header {
+  min-height: 82px;
   display: grid;
-  gap: 18px;
-  background: linear-gradient(110deg, #e0f2ea 25%, #eef8f0 42%, #e0f2ea 60%);
+  grid-template-columns: 36px 118px 1fr;
+  align-items: center;
+  gap: 10px;
+  border-bottom: 1px solid var(--boot-line);
+}
+.boot-logo {
+  width: 35px;
+  height: 35px;
+  border-radius: 10px;
+  background: var(--boot-fill-strong);
+}
+.boot-guest header i {
+  width: 92px;
+  height: 19px;
+  border-radius: 7px;
+  background: var(--boot-fill);
+}
+.boot-guest header b {
+  justify-self: end;
+  width: 72px;
+  height: 36px;
+  border-radius: 12px;
+  background: var(--boot-soft);
+}
+.boot-guest main {
+  min-height: 600px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(440px, 1.12fr);
+  align-items: center;
+  gap: clamp(42px, 7vw, 96px);
+  padding: clamp(60px, 8vw, 112px) 0 74px;
+}
+.boot-copy {
+  display: grid;
+  justify-items: start;
+}
+.boot-kicker {
+  width: 210px;
+  height: 28px;
+  margin-bottom: 24px;
+  border-radius: 999px;
+  background: var(--boot-soft);
+}
+.boot-copy h1,
+.boot-copy p {
+  width: 100%;
+  margin: 0;
+  display: grid;
+  gap: 11px;
+}
+.boot-copy h1 span {
+  height: clamp(48px, 5.5vw, 68px);
+  border-radius: 12px;
+  background: var(--boot-fill-strong);
+}
+.boot-copy h1 span:nth-child(1) {
+  width: 86%;
+}
+.boot-copy h1 span:nth-child(2) {
+  width: 96%;
+}
+.boot-copy h1 span:nth-child(3) {
+  width: 72%;
+}
+.boot-copy p {
+  margin-top: 30px;
+  gap: 9px;
+}
+.boot-copy p span {
+  width: 94%;
+  height: 17px;
+  border-radius: 7px;
+  background: var(--boot-fill);
+}
+.boot-copy p span:nth-child(2) {
+  width: 88%;
+}
+.boot-copy p span:nth-child(3) {
+  width: 68%;
+}
+.boot-copy > div {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 34px;
+}
+.boot-copy > div b {
+  width: 170px;
+  height: 52px;
+  border-radius: 15px;
+  background: var(--boot-fill-strong);
+}
+.boot-copy > div i {
+  width: 170px;
+  height: 15px;
+  border-radius: 7px;
+  background: var(--boot-fill);
+}
+.boot-art {
+  position: relative;
+  min-height: 420px;
+  overflow: hidden;
+  border: 1px solid var(--boot-line);
+  border-radius: 34px;
+  background: linear-gradient(
+    110deg,
+    var(--boot-art) 28%,
+    var(--boot-soft) 45%,
+    var(--boot-art) 62%
+  );
   background-size: 250% 100%;
-  animation: glow 1.8s infinite linear;
+  animation: boot-glow 1.7s linear infinite;
 }
-.boot-frame section i {
-  background: #c5e0d4;
-  width: 26%;
-}
-.boot-frame section b {
-  background: #bedbce;
-  width: 43%;
-}
-.boot-frame section span {
+.boot-art i {
   width: 145px;
-  height: 44px;
-  background: #a4cab9;
+  height: 24px;
+  margin: 40px;
+  border-radius: 8px;
+  background: var(--boot-fill-strong);
 }
-.boot-frame div {
+.boot-art span {
+  position: absolute;
+  width: 72%;
+  height: 180px;
+  right: -8%;
+  bottom: 0;
+  border-radius: 50% 50% 0 0;
+  background: var(--boot-fill-strong);
+  opacity: 0.55;
+}
+.boot-art b {
+  position: absolute;
+  width: 64%;
+  height: 72px;
+  left: 10%;
+  bottom: 42px;
+  border-radius: 18px;
+  background: var(--boot-fill);
+}
+.boot-benefits {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+  gap: 14px;
+  padding-bottom: 60px;
 }
-.boot-frame div i {
-  height: 88px;
-  background: #e9efec;
+.boot-benefits i {
+  height: 106px;
+  border: 1px solid var(--boot-line);
+  border-radius: 20px;
+  background: var(--boot-soft);
 }
-.boot-frame div:last-child i {
-  height: 190px;
-}
-.boot-frame > span {
-  width: 50%;
-}
-@keyframes glow {
+@keyframes boot-glow {
   from {
     background-position: 100% 0;
   }
@@ -63,7 +194,7 @@
     background-position: -100% 0;
   }
 }
-@keyframes appear {
+@keyframes boot-appear {
   from {
     opacity: 0;
   }
@@ -71,20 +202,55 @@
     opacity: 1;
   }
 }
-@media (max-width: 640px) {
-  .boot-frame div {
+@media (max-width: 920px) {
+  .boot-guest main {
+    grid-template-columns: 1fr;
+    padding-top: 58px;
+  }
+  .boot-copy {
+    justify-items: center;
+    text-align: center;
+  }
+  .boot-copy h1 span,
+  .boot-copy p span {
+    margin-inline: auto;
+  }
+  .boot-art {
+    width: min(660px, 100%);
+    margin: auto;
+  }
+  .boot-benefits {
     grid-template-columns: 1fr;
   }
-  .boot-frame section {
-    padding: 24px;
+}
+@media (max-width: 600px) {
+  .boot-guest {
+    width: calc(100% - 32px);
   }
-  .boot-frame div i {
-    height: 65px;
+  .boot-guest header {
+    min-height: 70px;
+    grid-template-columns: 35px 1fr auto;
+  }
+  .boot-guest main {
+    min-height: 0;
+    gap: 30px;
+    padding: 44px 0 42px;
+  }
+  .boot-copy h1 span {
+    height: clamp(42px, 13vw, 56px);
+  }
+  .boot-copy > div {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .boot-art {
+    min-height: 330px;
+    border-radius: 24px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  .boot-frame,
-  .boot-frame section {
+  .boot-guest,
+  .boot-art {
     animation: none;
   }
 }

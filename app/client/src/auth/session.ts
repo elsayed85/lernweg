@@ -127,11 +127,11 @@ export async function signIn() {
 
 export async function signOut() {
   await fetch('/api/auth/session', { method: 'DELETE' })
-  await fetch(issuer + '/revoke', {
+  await fetch(issuer + '/logout', {
     method: 'POST',
     credentials: 'include',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-    body: new URLSearchParams({ client_id: clientId }),
+    body: new URLSearchParams(),
   }).catch(() => undefined)
   location.assign('/')
 }

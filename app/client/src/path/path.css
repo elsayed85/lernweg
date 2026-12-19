@@ -1,0 +1,479 @@
+.path-heading {
+  margin-bottom: 18px;
+}
+.levels .tabs__tab {
+  padding-inline: 18px;
+  font-weight: 600;
+}
+.hero {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  min-height: 254px;
+  border-radius: 22px;
+  background: linear-gradient(108deg, #e0f2ea, #e3f3e9 67%, #f9efd7);
+}
+.hero .berlin-scene {
+  position: absolute;
+  inset: auto -1px 0 auto;
+  width: 50%;
+  z-index: -1;
+  pointer-events: none;
+}
+.hero-copy {
+  padding: 27px 34px;
+  max-width: 59%;
+}
+.eyebrow,
+.course-count,
+.status-line,
+.status-line span {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.eyebrow {
+  text-transform: uppercase;
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 720;
+  color: #0d634f;
+}
+.hero :is(h1, h2) {
+  font-size: clamp(30px, 2.75vw, 40px);
+  letter-spacing: -1.5px;
+  font-weight: 690;
+  margin: 10px 0 13px;
+  line-height: 1.14;
+  text-wrap: balance;
+  color: #153a31;
+}
+.course-count,
+.status-line,
+.hero p {
+  font-size: 14px;
+  color: #49665e;
+  font-weight: 530;
+}
+.course-count {
+  gap: 12px;
+}
+.course-count .progress-bar__track {
+  background: #c8dfd5;
+}
+.status-line {
+  margin: 11px 0 20px;
+  color: #2b594d;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.status-line span {
+  gap: 6px;
+}
+.hero .actions {
+  gap: 20px;
+}
+.hero .button {
+  height: 46px;
+  font-size: 15px;
+  border-radius: 12px;
+  padding-inline: 20px;
+}
+.hero .text-link {
+  flex-shrink: 1;
+}
+[dir='rtl'] .hero {
+  background: linear-gradient(-108deg, #e0f2ea, #e3f3e9 67%, #f9efd7);
+}
+[dir='rtl'] .hero .berlin-scene {
+  inset: auto auto 0 -1px;
+}
+.guides {
+  margin-top: 10px;
+  padding: 0 4px;
+}
+.guides button,
+.stage-intro button {
+  min-height: 42px;
+}
+.guides .text-link {
+  font-size: 14px;
+  gap: 8px;
+}
+.guides .text-link:hover,
+.stage-intro .text-link:hover {
+  text-decoration: none;
+  color: #119274;
+}
+:is(.session-row, .guides, .stage-intro) button[aria-expanded='true'] svg:last-child {
+  transform: rotate(180deg);
+}
+.guide-title {
+  margin: 19px 0 13px;
+}
+.guide-title h3 {
+  font-size: 19px;
+  letter-spacing: -0.5px;
+  font-weight: 660;
+}
+.guide-grid,
+.lesson-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 17px;
+}
+.guide-grid a,
+.lesson-card,
+.stage-check {
+  border-radius: 16px;
+  background: white;
+  border: 1px solid #dfe7e1;
+  box-shadow: 0 2px 7px #21392f04;
+}
+.guide-grid a {
+  padding: 14px 17px;
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  font-weight: 620;
+}
+.guide-grid .tile {
+  height: 41px;
+  width: 41px;
+  border-radius: 12px;
+}
+.guide-grid small,
+.session-row small {
+  font-weight: 480;
+  margin-top: 2px;
+  text-align: start;
+}
+.guide-grid a > svg,
+.stage-check .forward {
+  margin-inline-start: auto;
+  color: #59746c;
+}
+.guide-grid a:hover,
+.lesson-card:hover,
+.lesson-card:focus-within {
+  box-shadow: 0 6px 18px #1231220d;
+  border-color: #a3cdbd;
+}
+.guides .more {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 550;
+}
+.stages,
+.stages div,
+.stages div a,
+.stage-intro h2,
+.session-row,
+.session-row a,
+.session-row button,
+.checklist > div {
+  display: flex;
+  align-items: center;
+}
+.stages {
+  gap: 16px;
+  margin: 14px 0 20px;
+  padding-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.stages strong {
+  font-size: 16px;
+}
+.stages div {
+  gap: 7px;
+}
+.stages div a,
+.stages > a {
+  border: 1px solid #dce5df;
+  padding: 0 14px;
+  height: 40px;
+  border-radius: 11px;
+  background: white;
+  justify-content: center;
+  font-weight: 590;
+  font-size: 14px;
+}
+.stages div a {
+  width: 43px;
+}
+.stages > a {
+  margin-inline-start: auto;
+}
+.stages div a:hover,
+.stages > a:hover,
+.session-row:hover,
+.session-row button:hover {
+  background: #edf6f1;
+  text-decoration: none;
+}
+.stages div a[aria-current] {
+  background: var(--green);
+  border-color: var(--green);
+  color: white;
+}
+.stage-intro {
+  margin-bottom: 16px;
+}
+.stage-intro h2 {
+  gap: 14px;
+  font-size: 23px;
+}
+.stage-intro .chip {
+  letter-spacing: normal;
+}
+.stage-intro button {
+  padding-inline: 14px;
+  border-radius: 14px;
+  background: var(--soft);
+}
+.lesson-card {
+  padding: 0;
+  gap: 0;
+  transition:
+    border-color 180ms,
+    box-shadow 180ms;
+  overflow: hidden;
+  border-radius: 18px;
+}
+.lesson-cover {
+  position: relative;
+  aspect-ratio: 2.53;
+  background: #e1f2ea;
+}
+.lesson-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+}
+.lesson-cover .foundations {
+  object-fit: contain;
+  object-position: center bottom;
+}
+.lesson-cover span,
+.lesson-cover small {
+  position: absolute;
+  font-size: 12px;
+  line-height: 1.5;
+  font-weight: 640;
+  border-radius: 8px;
+  padding: 4px 9px;
+}
+.lesson-cover span {
+  inset-block-start: 13px;
+  inset-inline-start: 13px;
+  background: #ffffffed;
+}
+.lesson-cover small {
+  inset-block-end: 12px;
+  inset-inline-end: 13px;
+  background: #102d27d9;
+  color: #fff;
+}
+.lesson-card h3 {
+  font-size: 18px;
+  letter-spacing: -0.45px;
+  font-weight: 655;
+  padding: 14px 17px;
+}
+.session-row {
+  border-top: 1px solid var(--line);
+}
+.session-row.current {
+  background: #edf8f2;
+  border-inline-start: 3px solid #2c9a72;
+}
+.session-row a {
+  gap: 12px;
+  padding: 13px 0;
+  padding-inline-start: 17px;
+  font-weight: 620;
+  flex: 1;
+  line-height: 1.28;
+}
+.session-row svg {
+  color: var(--green);
+}
+.session-row .forward {
+  margin-inline-start: auto;
+}
+.session-row button {
+  padding: 16px;
+}
+.checklist {
+  padding: 4px 17px 13px;
+  font-size: 14px;
+}
+.checklist > div {
+  gap: 9px;
+  padding: 9px 0;
+}
+.stage-check {
+  margin-top: 20px;
+  padding: 16px 19px;
+}
+@media (max-width: 990px) {
+  .hero-copy {
+    padding: 25px;
+    max-width: 65%;
+  }
+  .hero .berlin-scene {
+    width: 43%;
+  }
+  .hero .actions {
+    gap: 12px;
+  }
+  .guide-grid,
+  .lesson-grid {
+    gap: 12px;
+  }
+  .guide-grid a {
+    font-size: 14px;
+    padding: 12px;
+    gap: 9px;
+  }
+  .guide-grid a > svg {
+    display: none;
+  }
+  .stages div a {
+    width: 38px;
+  }
+  .lesson-card h3 {
+    font-size: 16px;
+  }
+  .session-row a {
+    padding-inline-start: 11px;
+    font-size: 14px;
+    gap: 8px;
+  }
+  .session-row button {
+    padding: 12px;
+  }
+}
+@media (max-width: 760px) {
+  .guide-grid,
+  .lesson-grid {
+    grid-template-columns: 1fr;
+  }
+  .guide-grid a > svg {
+    display: block;
+  }
+  .stages {
+    gap: 9px;
+    flex-wrap: wrap;
+  }
+  .stages div {
+    order: 3;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .stages div a {
+    flex: 1;
+  }
+  .stages > a {
+    border: 0;
+    padding: 0;
+    background: none;
+    height: 32px;
+  }
+  .hero-copy {
+    max-width: 70%;
+  }
+  .status-line {
+    gap: 9px;
+  }
+  .hero .berlin-scene {
+    width: 39%;
+  }
+}
+@media (max-width: 600px) {
+  .path-heading {
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .levels .tabs__tab {
+    font-size: 12px;
+    padding-inline: 8px;
+    gap: 3px;
+  }
+  .hero {
+    border-radius: 18px;
+  }
+  .hero-copy {
+    padding: 22px 19px 37%;
+    max-width: 100%;
+    width: 100%;
+  }
+  .hero :is(h1, h2) {
+    font-size: 28px;
+    letter-spacing: -1px;
+  }
+  .hero .berlin-scene {
+    width: 78%;
+  }
+  .eyebrow {
+    font-size: 11px;
+  }
+  .hero .actions {
+    gap: 14px;
+    align-items: flex-start;
+    flex-direction: column;
+  }
+  .course-count,
+  .status-line {
+    font-size: 13px;
+  }
+  .course-count .progress-bar {
+    max-width: 92px;
+  }
+  .status-line {
+    margin-bottom: 16px;
+  }
+  .guides .text-link {
+    font-size: 13px;
+    gap: 6px;
+    flex-shrink: 1;
+  }
+  .guide-title {
+    margin-top: 13px;
+    flex-wrap: wrap;
+  }
+  .guide-title h3 {
+    font-size: 17px;
+  }
+  .stage-intro h2 {
+    font-size: 20px;
+    gap: 9px;
+  }
+  .stage-intro .chip {
+    font-size: 12px;
+  }
+  .stage-intro {
+    flex-wrap: wrap;
+  }
+  .stages div {
+    gap: 4px;
+  }
+  .stages div a {
+    padding: 0;
+    width: auto;
+    height: 40px;
+  }
+}
+.lesson-cards-link {
+  padding: 0 17px 13px;
+  width: fit-content;
+  font-size: 13px;
+}
+.tile.cards {
+  background: #e1efe9;
+  color: var(--green);
+}

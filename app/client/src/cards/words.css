@@ -1,0 +1,105 @@
+.tap-word {
+  font: inherit;
+  color: inherit;
+  background: none;
+  padding: 0;
+  display: inline;
+  text-decoration: underline dotted #67998880;
+  text-underline-offset: 0.2em;
+  text-decoration-thickness: 1px;
+  border-radius: 4px;
+}
+.tap-word:hover,
+.tap-word:focus-visible {
+  background: var(--soft);
+  color: var(--green);
+}
+.word-definition {
+  display: grid;
+  gap: 9px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.word-definition + .word-definition {
+  border-top: 1px solid var(--line);
+  margin-top: 14px;
+  padding-top: 14px;
+}
+.word-sample {
+  border-inline-start: 2px solid var(--line);
+  padding-inline-start: 12px;
+  margin-block: 8px;
+}
+.word-sample a {
+  color: var(--muted);
+  font-size: 11px;
+}
+.save-word {
+  justify-self: center;
+  color: var(--green);
+}
+.fc-entry .actions {
+  gap: 4px;
+}
+.fc-listen,
+.synthetic {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  flex-wrap: wrap;
+  vertical-align: middle;
+}
+.fc-listen .synthetic {
+  padding: 7px 9px;
+  border-radius: 12px;
+  background: var(--soft);
+  font-size: 13px;
+  color: var(--green);
+  font-weight: 600;
+}
+.fc-listen small {
+  flex-basis: 100%;
+  font-size: 12px;
+}
+.spell-guide {
+  color: var(--muted);
+  font-size: 14px;
+  max-width: 100%;
+}
+.spell-guide summary {
+  cursor: pointer;
+  color: var(--green);
+  font-weight: 600;
+}
+.spell-guide > div,
+.spell-guide > div span {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 4px;
+  max-width: 100%;
+}
+.spell-guide > div {
+  gap: 12px;
+  margin-block: 10px;
+}
+.spell-guide b {
+  display: grid;
+  place-items: center;
+  line-height: 1;
+  min-width: 25px;
+  min-height: 34px;
+  border-radius: 7px;
+  background: var(--soft);
+  color: var(--ink);
+  font-size: 18px;
+}
+.spell-guide a,
+.fc-listen a {
+  text-decoration: underline;
+}
+.fc-entry > .between:first-child,
+.word-definition > .between:first-child {
+  flex-wrap: wrap;
+}

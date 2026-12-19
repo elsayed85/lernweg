@@ -1,0 +1,30 @@
+.library-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.library-filters .search-field {
+  flex: 1 1 300px;
+}
+.library-filters .search-field__group {
+  min-height: 44px;
+}
+@media (max-width: 760px) {
+  .library-filters .search-field {
+    flex-basis: 0;
+  }
+  .library-filters .select {
+    flex: 1 1 auto;
+  }
+  .library-filters input {
+    font-size: 16px;
+  }
+}
+.library-options .select {
+  width: 100%;
+}
+.library-filters .button--icon-only {
+  width: 44px;
+  height: 44px;
+}

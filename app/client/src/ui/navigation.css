@@ -1,0 +1,148 @@
+.wrap {
+  max-width: 1180px;
+  width: 91%;
+  margin: auto;
+}
+main.wrap {
+  padding: 28px 0 60px;
+}
+.topbar {
+  background: white;
+  border-bottom: 1px solid var(--line);
+}
+.topbar .wrap,
+.brand,
+.topbar nav,
+.topbar nav a,
+.tools,
+.between,
+.text-link,
+.actions,
+.icon-button {
+  display: flex;
+  align-items: center;
+}
+.topbar .wrap {
+  height: 76px;
+  justify-content: space-between;
+}
+.brand {
+  direction: ltr;
+  color: #124f40;
+  font-weight: 740;
+  font-size: 25px;
+  letter-spacing: -1.15px;
+  gap: 8px;
+}
+.topbar nav {
+  gap: 4px;
+}
+.topbar nav a {
+  min-height: 44px;
+  padding-inline: clamp(10px, 1.2vw, 18px);
+  border-radius: 14px;
+  gap: 8px;
+  font-size: 14px;
+  font-weight: 560;
+  color: #526660;
+  justify-content: center;
+}
+.topbar nav a:hover,
+.icon-button:hover {
+  background: var(--sand);
+  color: var(--green);
+}
+.topbar nav a[aria-current] {
+  background: var(--soft);
+  color: var(--green);
+  font-weight: 680;
+}
+.tools {
+  gap: 4px;
+}
+.account-avatar {
+  width: 34px;
+  height: 34px;
+  margin-inline-start: 4px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  object-fit: cover;
+}
+.account-signout {
+  display: none;
+}
+.tools:hover .account-signout,
+.tools:focus-within .account-signout {
+  display: flex;
+}
+.tools .icon-button {
+  color: #295146;
+}
+.button.language {
+  color: var(--green);
+  font-weight: 650;
+  font-size: 14px;
+  padding-inline: 13px;
+  margin-inline-start: 6px;
+  border-color: #c6dbd1;
+}
+.page-title {
+  margin-bottom: 22px;
+}
+@media (max-width: 990px) {
+  :root {
+    --navigation-height: calc(72px + env(safe-area-inset-bottom));
+    scroll-padding-bottom: calc(var(--navigation-height) + 14px);
+  }
+  main.wrap {
+    padding-block: 20px calc(var(--navigation-height) + 24px);
+  }
+  .topbar .wrap {
+    height: 64px;
+  }
+  .topbar nav {
+    position: fixed;
+    inset: auto 0 0;
+    height: var(--navigation-height);
+    z-index: 10;
+    gap: 2px;
+    padding: 6px 2% calc(6px + env(safe-area-inset-bottom));
+    border-top: 1px solid var(--line);
+    background: #fffffffa;
+    box-shadow: 0 -4px 22px #14372906;
+  }
+  .topbar nav a {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    padding-inline: 0;
+    font-size: clamp(10px, 2.95vw, 12px);
+    flex-direction: column;
+    gap: 4px;
+    line-height: 1.25;
+    text-align: center;
+  }
+  .brand {
+    font-size: 22px;
+    gap: 4px;
+  }
+  .brand img {
+    width: 31px;
+  }
+  .tools {
+    gap: 0;
+  }
+  .button.language {
+    margin-inline-start: 2px;
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+}
+@media (max-width: 360px) {
+  .brand {
+    font-size: 19px;
+  }
+  .brand img {
+    width: 26px;
+  }
+}

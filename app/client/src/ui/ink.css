@@ -1,0 +1,61 @@
+.ink-pad {
+  border: 1px solid #d8e1db;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  min-width: 0;
+  container-type: inline-size;
+}
+.ink-tools {
+  display: flex;
+  align-items: center;
+  padding: 5px 8px;
+  gap: 2px;
+  flex-wrap: wrap;
+  background: #f7faf7;
+  border-bottom: 1px solid var(--line);
+}
+.ink-tools span:empty {
+  flex: 1;
+}
+.ink-tools .button {
+  min-width: 34px;
+  min-height: 36px;
+  height: 36px;
+  padding: 4px;
+  border-radius: 10px;
+}
+.ink-tools .button[aria-pressed='true'].button--ghost {
+  background: #dceae4;
+}
+.ink-tools .button:last-child {
+  font-size: 12px;
+  padding-inline: 9px;
+}
+.ink-pad canvas {
+  display: block;
+  touch-action: none;
+  cursor: crosshair;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+  width: 100%;
+  height: clamp(172px, 29dvh, 310px);
+  background:
+    repeating-linear-gradient(transparent 0 35px, #d9e6f1 35px 36px),
+    linear-gradient(to right, transparent 0 22px, #f1d5d4 22px 23px, transparent 23px);
+}
+@container (max-width:400px) {
+  .ink-tools {
+    padding: 4px;
+    gap: 0;
+  }
+  .ink-tools .button {
+    min-width: 30px;
+    width: 31px;
+  }
+  .ink-tools .button:last-child {
+    width: auto;
+    padding-inline: 5px;
+  }
+}

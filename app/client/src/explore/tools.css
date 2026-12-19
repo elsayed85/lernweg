@@ -1,0 +1,147 @@
+.command-dialog > div {
+  display: flex;
+  flex-direction: column;
+  max-height: 78dvh;
+  min-height: 0;
+}
+.command-dialog .search-field {
+  width: 100%;
+  flex: none;
+}
+.command-list {
+  display: grid;
+  overflow: auto;
+  min-height: 0;
+  margin-top: 10px;
+}
+.command-list button {
+  display: flex;
+  align-items: center;
+  text-align: start;
+  gap: 12px;
+  min-height: 42px;
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.command-list button:is(:hover, [data-active='true']) {
+  background: var(--soft);
+  color: var(--green);
+}
+.command-list button span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.duration-options {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 9px;
+  margin: 16px 0;
+}
+.duration-options .button {
+  width: 100%;
+  min-width: 0;
+}
+.plan-preview li {
+  padding: 13px 0;
+  border-top: 1px solid var(--line);
+  font-size: 15px;
+}
+.plan-preview bdi {
+  white-space: nowrap;
+  font-weight: 600;
+  color: var(--green);
+}
+.plan-ribbon {
+  position: sticky;
+  top: 0;
+  z-index: 12;
+  background: var(--soft);
+  border-bottom: 1px solid var(--line);
+}
+.plan-ribbon > .wrap {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  padding-block: 6px;
+}
+.plan-ribbon strong {
+  font-variant-numeric: tabular-nums;
+}
+.plan-ribbon button:nth-child(3) {
+  font-size: 14px;
+  flex: 1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  text-align: start;
+}
+.focus-mode .topbar,
+.focus-mode .task-outline,
+.focus-mode .fc-links,
+.focus-mode .fc-head,
+.focus-mode .guides {
+  display: none;
+}
+.focus-mode .study-grid {
+  display: block;
+}
+.focus-mode main.wrap {
+  max-width: 980px;
+  padding-top: 12px;
+}
+.leave-focus {
+  display: flex;
+  margin-inline: auto 4.5%;
+  margin-top: 8px;
+}
+.focus-mode .pdf-scroll {
+  height: 75dvh;
+}
+.focus-mode .fc-layout {
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 740px;
+  margin: auto;
+}
+.focus-mode .fc-side {
+  display: none;
+}
+@media (min-width: 991px) and (max-width: 1180px) {
+  .topbar .wrap {
+    width: 97%;
+  }
+  .topbar nav a {
+    padding-inline: 8px;
+    font-size: 13px;
+  }
+  .brand {
+    font-size: 21px;
+  }
+  .tools {
+    gap: 0;
+  }
+}
+@media (max-width: 1190px) {
+  .tools .icon-button {
+    width: 36px;
+  }
+}
+@media (max-width: 450px) {
+  .topbar .brand {
+    font-size: 0;
+    gap: 0;
+  }
+  .tools {
+    gap: 1px;
+  }
+  .tools .icon-button {
+    width: 40px;
+  }
+}
+@media (max-width: 360px) {
+  .tools .icon-button {
+    width: 34px;
+  }
+  .plan-ribbon > .wrap {
+    gap: 3px;
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "lernweg",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "start": "node app/server/index.mjs",
+    "test": "npm run build && node --test tests/*.test.ts && node app/tools/test-server.mjs && python3 -m unittest test_snapshot && python3 -m unittest discover -s tools/study_sources",
+    "prepare:cards": "python3 tools/study_sources/native.py",
+    "prepare:study": "node app/tools/study-data/prepare.ts",
+    "audit:a1": "node app/tools/check-a1-files.mjs && node app/tools/audit-a1.mjs",
+    "check:course": "node app/tools/check.mjs",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "prestart": "npm run build",
+    "migrate": "node --env-file-if-exists=.env app/server/progress/migrate.mjs",
+    "lint": "eslint app tests *.js *.ts",
+    "test:e2e": "playwright test",
+    "format": "prettier --write app tests *.ts *.js *.json",
+    "format:check": "prettier --check app tests *.ts *.js *.json",
+    "benchmark": "node app/tools/benchmark.mjs"
+  },
+  "dependencies": {
+    "@heroui/react": "^3.2.9",
+    "@heroui/styles": "^3.2.9",
+    "jose": "^6.3.1",
+    "lucide-react": "^1.94.0",
+    "pdfjs-dist": "^6.5.438",
+    "perfect-freehand": "1.2.3",
+    "pg": "^8.23.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "react-youtube": "^10.1.0",
+    "sharp": "^0.35.6",
+    "ts-fsrs": "5.2.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/youtube": "^0.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "prettier": "^3.10.3",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vite": "^8.4.4"
+  }
+}

@@ -1,0 +1,7 @@
+node_modules/
+app/dist/
+tmp/
+package-lock.json
+test-results/
+playwright-report/
+tools/collection/

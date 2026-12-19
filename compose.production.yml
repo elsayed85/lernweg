@@ -1,0 +1,66 @@
+name: sayedstack-lernweg
+
+x-image: &image ghcr.io/elsayed85/lernweg:${IMAGE_TAG:?IMAGE_TAG is required}
+
+services:
+  lernweg:
+    image: *image
+    restart: unless-stopped
+    stop_grace_period: 20s
+    env_file: [.env]
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 4173
+      LERNWEG_DATA_ROOT: /data/course
+      LERNWEG_STUDY_ROOT: /data/study
+    volumes:
+      - ${COURSE_RELEASE_PATH:?COURSE_RELEASE_PATH is required}:/data/course:ro
+      - ${STUDY_RELEASE_PATH:?STUDY_RELEASE_PATH is required}:/data/study:ro
+    networks: [edge, data]
+    read_only: true
+    tmpfs:
+      - /tmp:size=64m,mode=1777
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    deploy:
+      resources:
+        limits:
+          cpus: "0.75"
+          memory: 768M
+        reservations:
+          memory: 128M
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:4173/health').then(r=>{if(!r.ok)process.exit(1)}).catch(()=>process.exit(1))"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 15s
+    labels:
+      - traefik.enable=true
+      - traefik.docker.network=sayedstack_edge
+      - traefik.http.routers.lernweg.rule=Host(`deutsch.sayedstack.com`)
+      - traefik.http.routers.lernweg.entrypoints=websecure
+      - traefik.http.routers.lernweg.tls=true
+      - traefik.http.routers.lernweg.tls.certresolver=cloudflare
+      - traefik.http.routers.lernweg.middlewares=security-headers@file,api-ratelimit@file,api-body-limit@file
+      - traefik.http.services.lernweg.loadbalancer.server.port=4173
+      - sayedstack.monitoring.url=https://deutsch.sayedstack.com/health
+
+  migrate:
+    image: *image
+    profiles: [migrate]
+    command: ["node", "app/server/progress/migrate.mjs"]
+    env_file: [.env]
+    networks: [data]
+    read_only: true
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+
+networks:
+  edge:
+    name: sayedstack_edge
+    external: true
+  data:
+    name: sayedstack_data
+    external: true

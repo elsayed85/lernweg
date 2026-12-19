@@ -1,0 +1,614 @@
+[
+  {
+    "words": ["der Buchstabe", "die Zahl", "zwölf"],
+    "task": "Spell your name and say a number.",
+    "ar": "تهجّى اسمك وقول رقم.",
+    "example": "Ich heiße Lina. L – I – N – A. Meine Nummer ist zwölf.",
+    "title": "Sixteen or sixty?",
+    "tip": "Listen to the ending. In sechzehn the last part is zehn (ten). In sechzig it is zig. Say 16 and 60 in random order and write the digits you hear.",
+    "tipAr": "ركّز في الآخر. sechzehn آخرها zehn يعني عشرة، وsechzig آخرها zig. سجّل الرقمين بترتيب مختلف واكتب اللي تسمعه.",
+    "question": "10 + 6 = ___",
+    "answer": "sechzehn",
+    "distractor": "sechzig",
+    "listen": ["sechzehn", "sechzig"],
+    "guide": {
+      "pages": "2–5",
+      "goals": [
+        {
+          "en": "Recognise the alphabet, umlauts and common letter combinations.",
+          "ar": "ميّز الحروف والأوملاوت وأشهر مجموعات الحروف."
+        },
+        {
+          "en": "Hear, say and write the numbers 0–100.",
+          "ar": "اسمع وقول واكتب الأرقام من 0 لـ 100."
+        },
+        {
+          "en": "Spell your name and check it letter by letter.",
+          "ar": "تهجّى اسمك وراجعه حرف حرف."
+        }
+      ],
+      "careful": [
+        {
+          "de": "richtig",
+          "en": "In standard German, final -ig usually sounds like the ch in ich. The spelling still ends in -ig.",
+          "ar": "في النطق القياسي آخر -ig غالبًا صوته زي ch في ich، لكن الكتابة بتفضل -ig."
+        },
+        {
+          "de": "durch",
+          "en": "Durch has the ich sound. The vowel shortcut on the page has exceptions, so learn the sound with each word.",
+          "ar": "كلمة durch فيها صوت ich. قاعدة حروف العلة في الصفحة ليها استثناءات، فاسمع كل كلمة واتعلّم صوتها معاها."
+        },
+        {
+          "de": "am ersten · am zweiten · am dritten",
+          "en": "The page shows ordinal stems. In a date after am, add the ending and use the irregular forms ersten and dritten.",
+          "ar": "الصفحة كاتبة أصل العدد الترتيبي. في التاريخ بعد am زوّد النهاية، وخد بالك من ersten وdritten."
+        }
+      ]
+    }
+  },
+  {
+    "words": ["Guten Morgen!", "ich", "mein Name"],
+    "task": "Write one short sentence with ich, du and wir. Say them aloud and listen to the verb endings.",
+    "ar": "اكتب جملة قصيرة مع ich وdu وwir. قولهم بصوت عالي وركّز في نهاية الفعل.",
+    "example": "Ich wohne in Berlin. Du wohnst in Bonn. Wir lernen Deutsch.",
+    "title": "Who controls the verb ending?",
+    "tip": "Start with the subject. Use -e with ich, -st with du and -en with wir. Keep the verb in the second position in a statement.",
+    "tipAr": "ابدأ بالفاعل. مع ich استخدم -e، ومع du استخدم -st، ومع wir استخدم -en. في الجملة الخبرية خَلّي الفعل في المكان التاني.",
+    "question": "Du ___ in Berlin.",
+    "answer": "wohnst",
+    "distractor": "wohne",
+    "listen": ["ich", "du", "wir", "Sie"],
+    "guide": {
+      "pages": "6–11",
+      "goals": [
+        {
+          "en": "Choose der, das, die, ein or eine with a singular noun.",
+          "ar": "اختار der أو das أو die أو ein أو eine مع الاسم المفرد."
+        },
+        {
+          "en": "Match personal pronouns to the present-tense verb ending.",
+          "ar": "اربط ضمير الفاعل بنهاية الفعل في المضارع."
+        },
+        {
+          "en": "Introduce yourself with a greeting, name, origin and home city.",
+          "ar": "عرّف نفسك بالتحية والاسم والبلد والمدينة اللي ساكن فيها."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Bücher · keine Bücher",
+          "en": "Plural has no indefinite article. Say Bücher, and use keine Bücher when you negate it.",
+          "ar": "الجمع ملوش أداة نكرة. قول Bücher، وللنفي استخدم keine Bücher."
+        },
+        {
+          "de": "Sie lernen",
+          "en": "Formal Sie always starts with a capital S and uses the same -en verb ending as wir and plural sie.",
+          "ar": "Sie الرسمية دايمًا بحرف S كبير، والفعل معاها نهايته -en زي wir وsie الجمع."
+        },
+        {
+          "de": "mein Bruder · meine Mutter",
+          "en": "The possessive ending follows the noun. Use mein with Bruder and meine with Mutter.",
+          "ar": "نهاية ضمير الملكية بتتبع الاسم. استخدم mein مع Bruder وmeine مع Mutter."
+        }
+      ]
+    }
+  },
+  {
+    "words": ["heißen", "das Land", "Woher?"],
+    "task": "Introduce yourself again, add your country and ask a classmate where they are from.",
+    "ar": "عرّف نفسك تاني وزوّد بلدك واسأل زميلك هو منين.",
+    "example": "Ich heiße Lina und komme aus Ägypten. Woher kommst du?",
+    "title": "Origin or address?",
+    "tip": "Woher asks about origin. Wo asks where someone is or lives. Listen for aus in an answer about origin. Use aus Ägypten but aus der Schweiz.",
+    "tipAr": "Woher للسؤال عن الأصل وWo للسؤال عن المكان. اسمع كلمة aus في الإجابة. بنقول aus Ägypten لكن aus der Schweiz.",
+    "question": "___ kommst du? – Aus Berlin.",
+    "answer": "Woher",
+    "distractor": "Wo",
+    "listen": ["heißen", "Guten Tag", "Auf Wiedersehen", "tschüs"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "11–14",
+      "goals": [
+        {
+          "en": "Greet and say goodbye at the right time of day.",
+          "ar": "سلّم وودّع بالتعبير المناسب لوقت اليوم."
+        },
+        {
+          "en": "Ask for a name and origin with du or polite Sie.",
+          "ar": "اسأل عن الاسم والبلد بصيغة du أو Sie الرسمية."
+        },
+        {
+          "en": "Introduce yourself, then introduce another person.",
+          "ar": "عرّف نفسك وبعدها عرّف شخص تاني."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Wie heißen Sie? · Wie heißt du?",
+          "en": "Use these to ask someone’s name. Wer sind Sie? asks who a person is in a broader context and is not a direct replacement.",
+          "ar": "استخدم دول للسؤال عن الاسم. Wer sind Sie? معناها مين حضرتك في سياق أوسع، ومش بديل مباشر لسؤال الاسم."
+        },
+        {
+          "de": "Ich bin Hend. · Das ist Hend.",
+          "en": "Ich bin Hend introduces yourself. Das ist Hend introduces Hend to somebody else.",
+          "ar": "Ich bin Hend للتعريف بنفسك. Das ist Hend لما تعرّف شخص تاني على هند."
+        },
+        {
+          "de": "aus Ägypten · aus der Schweiz · aus dem Iran",
+          "en": "Most country names have no article. Keep the article with names such as die Schweiz and der Iran, and change it after aus.",
+          "ar": "أغلب أسماء الدول من غير أداة. احتفظ بالأداة مع die Schweiz وder Iran وغيّرها بعد aus."
+        }
+      ]
+    },
+    "extras": [
+      {
+        "label": "Repeat the conversations aloud",
+        "ar": "كرّر المحادثات بصوت عالي",
+        "path": "/lesson/a1-01/speaking"
+      },
+      {
+        "label": "Complete the name and origin dictation",
+        "ar": "حل إملاء الاسم والبلد",
+        "path": "/lesson/a1-01/writing"
+      },
+      {
+        "label": "Check transcripts and solutions",
+        "ar": "راجع النصوص والحلول",
+        "path": "/lesson/a1-01/review"
+      }
+    ],
+    "recall": {
+      "task": "Now speak to a teacher. Greet them and ask where they are from.",
+      "ar": "دلوقتي كلّم مدرّس. سلّم عليه واسأله هو منين بصيغة رسمية.",
+      "example": "Guten Tag, Herr Koch. Woher kommen Sie?"
+    }
+  },
+  {
+    "words": ["der Beruf", "wohnen", "ledig"],
+    "task": "Extend your introduction with your job and where you live.",
+    "ar": "كمّل التعريف بنفسك بشغلك ومكان سكنك.",
+    "example": "Ich komme aus Ägypten, wohne in Berlin und arbeite als Lehrerin.",
+    "title": "A job or a workplace?",
+    "tip": "Use als before the job and bei before the employer. When naming a profession after sein, you usually leave out the article.",
+    "tipAr": "قبل المهنة استخدم als وقبل جهة الشغل استخدم bei. لما تقول مهنتك بعد sein غالبًا مش محتاج أداة.",
+    "question": "Ich arbeite ___ Kellnerin.",
+    "answer": "als",
+    "distractor": "bei",
+    "listen": ["der Beruf", "wohnen", "verheiratet", "die Journalistin"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "15–18",
+      "goals": [
+        {
+          "en": "Name a profession and distinguish the job from the employer.",
+          "ar": "قول المهنة وفرّق بينها وبين جهة الشغل."
+        },
+        {
+          "en": "Give your age, home city and marital status.",
+          "ar": "قول سنك والمدينة اللي ساكن فيها وحالتك الاجتماعية."
+        },
+        {
+          "en": "Write a short profile and ask the same questions back.",
+          "ar": "اكتب نبذة قصيرة واسأل الشخص التاني نفس الأسئلة."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Was machen Sie beruflich? · Was sind Sie von Beruf?",
+          "en": "These are clear standard questions about someone’s profession. The lesson note’s Was arbeiten Sie? is less idiomatic in standard German.",
+          "ar": "دول سؤالين واضحين وطبيعيين عن المهنة. Was arbeiten Sie? اللي في الملاحظات أقل طبيعية في الألماني القياسي."
+        },
+        {
+          "de": "verheiratet · verheiraten",
+          "en": "Verheiratet describes someone who is married. Verheiraten is a verb meaning to marry someone to another person, so it cannot replace the adjective.",
+          "ar": "verheiratet صفة معناها متجوّز. verheiraten فعل معناه يجوّز حد لحد، فمينفعش يحل مكان الصفة."
+        },
+        {
+          "de": "der IT-Spezialist",
+          "en": "The vocabulary PDF has a spelling error. The full word is IT-Spezialist, and it means an IT specialist rather than only a computer repair technician.",
+          "ar": "في ملف الكلمات غلطة إملائية. الكلمة الكاملة IT-Spezialist ومعناها متخصص تكنولوجيا معلومات، مش بس صيانة كمبيوتر."
+        }
+      ]
+    },
+    "extras": [
+      {
+        "label": "Practise the job interview aloud",
+        "ar": "اتدرّب على حوار الشغل بصوت عالي",
+        "path": "/lesson/a1-02/speaking"
+      },
+      {
+        "label": "Complete the personal profile dictation",
+        "ar": "حل إملاء البيانات الشخصية",
+        "path": "/lesson/a1-02/writing"
+      },
+      {
+        "label": "Check transcripts and solutions",
+        "ar": "راجع النصوص والحلول",
+        "path": "/lesson/a1-02/review"
+      }
+    ],
+    "recall": {
+      "task": "Introduce a classmate. Give their city, profession and employer.",
+      "ar": "عرّفنا على زميلك وقول ساكن فين وبيشتغل إيه وفين.",
+      "example": "Das ist Ali. Er wohnt in Bonn und arbeitet als Koch bei einer Hotelkette."
+    }
+  },
+  {
+    "words": ["die Schwester", "der Bruder", "sprechen"],
+    "task": "Introduce a relative. Mention their job and a language they speak.",
+    "ar": "عرّف حد من عيلتك وقول شغله ولغة بيتكلمها.",
+    "example": "Meine Schwester ist Ärztin. Sie spricht Arabisch und Deutsch.",
+    "title": "Who owns it?",
+    "tip": "The ending of mein follows the next noun. Say mein Bruder and meine Schwester, whoever is speaking. Listen for the final e.",
+    "tipAr": "آخر mein بيتغيّر حسب الاسم اللي بعدها. بنقول mein Bruder وmeine Schwester مهما كان مين اللي بيتكلم. اسمع صوت الـ e في الآخر.",
+    "question": "Das ist ___ Bruder.",
+    "answer": "mein",
+    "distractor": "meine",
+    "recall": {
+      "task": "Swap the relative. Say what your brother does and which language he speaks.",
+      "ar": "غيّر الشخص. قول أخوك بيشتغل إيه وبيتكلم لغة إيه.",
+      "example": "Mein Bruder ist Lehrer. Er spricht Deutsch."
+    }
+  },
+  {
+    "words": ["der Tisch", "die Lampe", "teuer"],
+    "task": "Help your relative choose furniture. Give a price and use the right pronoun.",
+    "ar": "ساعد قريبك يختار عفش. قول السعر واستخدم الضمير المناسب.",
+    "example": "Meine Schwester sucht einen Tisch. Der Tisch hier ist schön. Er kostet 80 Euro.",
+    "title": "Keep the article in mind",
+    "tip": "Remember the article when you replace an object with a pronoun. Der Tisch becomes er, die Lampe becomes sie and das Sofa becomes es.",
+    "tipAr": "افتكر أداة الاسم لما تستبدله بضمير. der Tisch يبقى er وdie Lampe تبقى sie وdas Sofa يبقى es.",
+    "question": "Die Lampe ist schön. ___ kostet 30 Euro.",
+    "answer": "Sie",
+    "distractor": "Er",
+    "recall": {
+      "task": "The table costs too much. Ask about the lamp and say what it costs.",
+      "ar": "الترابيزة غالية. اسأل عن الأباجورة وقول سعرها.",
+      "example": "Der Tisch ist zu teuer. Was kostet die Lampe? – Sie kostet 25 Euro."
+    }
+  },
+  {
+    "words": ["der Schlüssel", "rund", "das Holz"],
+    "task": "Describe a familiar object by shape and material. Spell its name.",
+    "ar": "اوصف حاجة تعرفها بالشكل والخامة وتهجّى اسمها.",
+    "example": "Der Tisch ist rund und aus Holz. T – I – S – C – H.",
+    "title": "Say what it is made of",
+    "tip": "Use aus before the material. Use ist without aus for a shape or colour. Compare Der Tisch ist rund and Der Tisch ist aus Holz.",
+    "tipAr": "استخدم aus قبل الخامة. للشكل أو اللون استخدم ist من غير aus. قارن بين Der Tisch ist rund وDer Tisch ist aus Holz.",
+    "question": "Der Stuhl ist ___ Holz.",
+    "answer": "aus",
+    "distractor": "rund",
+    "recall": {
+      "task": "Describe a key instead. Give its material, then spell the word including the umlaut.",
+      "ar": "اوصف مفتاح. قول معمول من إيه وتهجّى الكلمة بحرف الـ ü.",
+      "example": "Der Schlüssel ist aus Metall. S – C – H – L – Ü – S – S – E – L."
+    }
+  },
+  {
+    "words": ["der Drucker", "die Rechnung", "brauchen"],
+    "task": "Name two things in your office. Say what you still need.",
+    "ar": "سمّي حاجتين في مكتبك وقول لسه محتاج إيه.",
+    "example": "Ich habe einen Tisch und eine Lampe. Ich brauche noch einen Drucker.",
+    "title": "What do you need?",
+    "tip": "After brauchen, a masculine object takes einen. For a feminine object keep eine. Practise swapping Drucker for Rechnung.",
+    "tipAr": "بعد brauchen المفعول المذكّر بياخد einen. مع المؤنث خليك في eine. جرّب تبدّل Drucker بـ Rechnung.",
+    "question": "Wir brauchen ___ Rechnung.",
+    "answer": "eine",
+    "distractor": "einen",
+    "recall": {
+      "task": "You have a printer now. Ask for a pen and a receipt.",
+      "ar": "بقى عندك طابعة. اطلب قلم وفاتورة.",
+      "example": "Ich habe jetzt einen Drucker. Ich brauche noch einen Stift und eine Rechnung, bitte."
+    }
+  },
+  {
+    "words": ["schwimmen", "manchmal", "können"],
+    "task": "Move from work to free time. Say what you can do and how often.",
+    "ar": "بعد الشغل بتعمل إيه؟ قول بتعرف تعمل إيه وكل قد إيه.",
+    "example": "Nach der Arbeit gehe ich manchmal schwimmen. Ich kann auch gut tanzen.",
+    "title": "Two verbs, two places",
+    "tip": "After a form of können, put the activity at the end as an infinitive. In a yes-or-no question, the form of können comes first.",
+    "tipAr": "مع können حطّ الفعل التاني في المصدر في الآخر. في سؤال إجابته آه أو لأ ابدأ بتصريف können.",
+    "question": "Kannst du gut ___?",
+    "answer": "tanzen",
+    "distractor": "tanzt",
+    "recall": {
+      "task": "Ask about a friend’s hobby. Answer with an activity and how often you do it.",
+      "ar": "اسأل صاحبك عن هوايته. جاوب بنشاط وقول بتعمله كل قد إيه.",
+      "example": "Was machst du gern? – Ich spiele oft Fußball. Kannst du auch Fußball spielen?"
+    }
+  },
+  {
+    "words": ["der Abend", "morgen", "sich treffen"],
+    "task": "Invite a friend to your hobby. Agree on a day and a time.",
+    "ar": "اعزم صاحبك يشاركك هوايتك واتفقوا على يوم وساعة.",
+    "example": "Gehen wir morgen schwimmen? Wir können uns um sechs treffen.",
+    "title": "Tomorrow morning",
+    "tip": "Lowercase morgen means tomorrow. Der Morgen is the morning. Pair a day with am and a clock time with um.",
+    "tipAr": "morgen بحرف صغير معناها بكرة. der Morgen يعني الصبح. استخدم am مع اليوم وum مع الساعة.",
+    "question": "Treffen wir uns morgen ___ acht Uhr?",
+    "answer": "um",
+    "distractor": "am",
+    "recall": {
+      "task": "You can’t make the first time. Suggest a different day and time.",
+      "ar": "المعاد الأول مش مناسب. اقترح يوم وساعة تانيين.",
+      "example": "Morgen kann ich leider nicht. Treffen wir uns am Freitag um sieben?"
+    }
+  },
+  {
+    "words": ["das Brot", "das Getränk", "bestellen"],
+    "task": "Meet your friend in a café. Order a snack and a drink politely.",
+    "ar": "قابل صاحبك في كافيه واطلب حاجة خفيفة ومشروب بأدب.",
+    "example": "Ich hätte gern ein Käsebrötchen und einen Tee, bitte.",
+    "title": "One order, three genders",
+    "tip": "Keep the article when learning each order. Ask for einen Tee, eine Suppe or ein Brötchen. Only the masculine form changes here.",
+    "tipAr": "احفظ الطلب بالأداة. بنقول einen Tee وeine Suppe وein Brötchen. المذكّر بس هو اللي بيتغيّر هنا.",
+    "question": "Ich hätte gern ___ Tee.",
+    "answer": "einen",
+    "distractor": "ein",
+    "recall": {
+      "task": "Order for two people, then ask for the bill.",
+      "ar": "اطلب لاتنين وبعدين اطلب الحساب.",
+      "example": "Wir hätten gern zwei Suppen und zwei Tassen Tee, bitte. – Die Rechnung, bitte!"
+    }
+  },
+  {
+    "words": ["der Bahnhof", "abfahren", "umsteigen"],
+    "task": "Leave the café for the station. Ask about departure and changing trains.",
+    "ar": "اخرج من الكافيه للمحطة واسأل عن ميعاد القطر وتغيير القطر.",
+    "example": "Wann fährt der Zug nach Bonn ab? Muss ich umsteigen?",
+    "title": "Listen to the very end",
+    "tip": "In a main clause the prefix can tell you the direction. Der Zug fährt ab means it leaves. Der Zug kommt an means it arrives. Listen for ab or an before deciding.",
+    "tipAr": "استنى آخر الجملة عشان تفرّق بين المغادرة والوصول. Der Zug fährt ab يعني القطر هيتحرّك وDer Zug kommt an يعني هيوصل.",
+    "question": "Der Zug kommt um neun Uhr ___.",
+    "answer": "an",
+    "distractor": "ab",
+    "recall": {
+      "task": "A traveller missed the train. Ask when the next one leaves and from which platform.",
+      "ar": "المسافر فاته القطر. اسأل القطر الجاي هيتحرك إمتى ومن أنهي رصيف.",
+      "example": "Wann fährt der nächste Zug ab? Und von welchem Gleis?"
+    }
+  },
+  {
+    "words": ["gestern", "aufräumen", "einkaufen"],
+    "task": "Tell a friend what you bought yesterday and what you did afterwards.",
+    "ar": "احكي لصاحبك اشتريت إيه امبارح وعملت إيه بعدها.",
+    "example": "Gestern habe ich Brot gekauft. Dann habe ich die Küche aufgeräumt.",
+    "title": "Where does ge go?",
+    "tip": "In eingekauft, ge goes after ein and before the verb stem kauf. Compare gekauft and eingekauft. Keep the participle at the end.",
+    "tipAr": "في eingekauft حطّ ge بعد ein وقبل kauf. قارن gekauft وeingekauft. خلّي التصريف التالت في الآخر.",
+    "question": "Wir haben gestern ___.",
+    "answer": "eingekauft",
+    "distractor": "geeinkauft",
+    "recall": {
+      "task": "Ask a friend about yesterday. Answer with two activities in the opposite order.",
+      "ar": "اسأل صاحبك عن امبارح. جاوب بنشاطين بالعكس المرة دي.",
+      "example": "Was hast du gestern gemacht? – Erst habe ich aufgeräumt. Dann habe ich eingekauft."
+    }
+  },
+  {
+    "words": ["der Frühling", "die Reise", "letztes Jahr"],
+    "task": "Recount a trip. Use sein for the journey and haben for an activity.",
+    "ar": "احكي عن رحلة واستخدم sein للحركة وhaben للنشاط.",
+    "example": "Letztes Jahr bin ich nach Bonn gefahren. Dort habe ich meine Schwester besucht.",
+    "title": "A trip and a visit",
+    "tip": "Use sein for a journey to a destination and haben for visiting a person. Say Ich bin nach Köln gefahren and Ich habe Ali besucht.",
+    "tipAr": "مع السفر لمكان استخدم sein ومع زيارة شخص استخدم haben. قارن Ich bin nach Köln gefahren وIch habe Ali besucht.",
+    "question": "Letztes Jahr ___ ich nach Berlin gefahren.",
+    "answer": "bin",
+    "distractor": "habe",
+    "recall": {
+      "task": "Describe the return journey and say what you did at home.",
+      "ar": "احكي رجعت إزاي وعملت إيه في البيت.",
+      "example": "Ich bin mit dem Zug zurückgefahren. Zu Hause habe ich gekocht."
+    }
+  },
+  {
+    "words": ["geradeaus", "links", "die Kreuzung"],
+    "task": "Give directions from the station to a meeting point.",
+    "ar": "اوصف الطريق من المحطة لمكان المقابلة.",
+    "example": "Gehen Sie geradeaus und an der Kreuzung nach links. Dort ist das Café.",
+    "title": "At the junction",
+    "tip": "For a route, distinguish where you turn from the direction you take. An der Kreuzung gives the location. Nach links gives the direction.",
+    "tipAr": "فرّق بين مكان اللفة واتجاهها. an der Kreuzung يعني عند التقاطع وnach links يعني ناحية الشمال.",
+    "question": "Gehen Sie an der Kreuzung ___ links.",
+    "answer": "nach",
+    "distractor": "zu",
+    "recall": {
+      "task": "Give the route back to the station. Include a right turn and a landmark.",
+      "ar": "اوصف الطريق للرجوع للمحطة. قول هنلف يمين فين واذكر علامة في الطريق.",
+      "example": "Gehen Sie am Café nach rechts und dann geradeaus. Links ist der Bahnhof."
+    }
+  },
+  {
+    "words": ["die Wohnung", "das Zimmer", "neben"],
+    "task": "Continue the directions indoors. Tell your visitor where something is.",
+    "ar": "كمّل الوصف جوه البيت وقول لضيفك الحاجة فين.",
+    "example": "Das Zimmer ist links. Der Tisch steht neben dem Fenster.",
+    "title": "Where is it already?",
+    "tip": "A fixed position after neben uses the dative. Der Tisch becomes dem Tisch and die Tür becomes der Tür. Moving an item into a new position is different.",
+    "tipAr": "لو الحاجة موجودة في مكان ثابت بعد neben استخدم الداتيف. der Tisch تبقى dem Tisch وdie Tür تبقى der Tür. نقل الحاجة لمكان جديد مختلف.",
+    "question": "Die Lampe steht neben ___ Tür.",
+    "answer": "der",
+    "distractor": "die",
+    "recall": {
+      "task": "Your visitor lost a key. Say where it is in relation to the door.",
+      "ar": "ضيفك ضيّع مفتاحه. قول المفتاح فين بالنسبة للباب.",
+      "example": "Der Schlüssel liegt auf dem Tisch neben der Tür."
+    }
+  },
+  {
+    "words": ["die Stadt", "der Park", "die Nähe"],
+    "task": "Describe the area around your flat. Suggest a meeting place.",
+    "ar": "اوصف المنطقة حوالين شقتك واقترح مكان للمقابلة.",
+    "example": "In der Nähe meiner Wohnung gibt es einen Park. Treffen wir uns dort?",
+    "title": "What is nearby?",
+    "tip": "Es gibt introduces what is available and takes the accusative. A masculine noun needs einen. In der Nähe tells the listener it is nearby.",
+    "tipAr": "استخدم es gibt عشان تقول إيه الموجود. بعدها أكوزاتيف، فالمذكّر بياخد einen. in der Nähe يعني قريب.",
+    "question": "In der Nähe gibt es ___ Bahnhof.",
+    "answer": "einen",
+    "distractor": "ein",
+    "recall": {
+      "task": "The park is closed. Suggest another place nearby and agree on a time.",
+      "ar": "الجنينة مقفولة. اقترح مكان قريب واتفق على معاد.",
+      "example": "Hier gibt es ein Café. Treffen wir uns dort um vier?"
+    }
+  },
+  {
+    "words": ["die Dusche", "kaputt", "helfen"],
+    "task": "Report a problem in your hotel room. Ask politely for help.",
+    "ar": "بلّغ عن مشكلة في أوضة الفندق واطلب مساعدة بأدب.",
+    "example": "Die Dusche in meinem Zimmer ist kaputt. Könnten Sie mir bitte helfen?",
+    "title": "A polite request",
+    "tip": "Address hotel staff with Könnten Sie …? The person receiving help takes the dative. Use mir for me and uns for us.",
+    "tipAr": "في الفندق ابدأ الطلب بـ Könnten Sie. مع helfen الشخص اللي بياخد المساعدة بييجي في الداتيف. استخدم mir أو uns.",
+    "question": "Könnten Sie ___ bitte helfen?",
+    "answer": "mir",
+    "distractor": "mich",
+    "recall": {
+      "task": "You and a friend need help. Report a broken lift and ask for help for both of you.",
+      "ar": "إنت وصاحبك محتاجين مساعدة. بلّغ إن الأسانسير بايظ واطلب مساعدة ليكم إنتوا الاتنين.",
+      "example": "Der Aufzug ist kaputt. Könnten Sie uns bitte helfen?"
+    }
+  },
+  {
+    "words": ["der Wunsch", "reisen", "heiraten"],
+    "task": "Share a travel wish and give a reason for it.",
+    "ar": "قول نفسك تسافر فين وليه.",
+    "example": "Ich möchte nach Wien reisen, denn meine Schwester wohnt dort.",
+    "title": "A wish and a reason",
+    "tip": "Use möchte for a wish and will for a firm intention. After denn, keep the ordinary subject and verb order.",
+    "tipAr": "استخدم möchte للأمنية وwill للنية القوية. بعد denn خلّي ترتيب الفاعل والفعل زي الجملة العادية.",
+    "question": "Ich möchte reisen, denn ___ Urlaub.",
+    "answer": "ich habe",
+    "distractor": "habe ich",
+    "recall": {
+      "task": "Give the reason in a second sentence with nämlich.",
+      "ar": "قول السبب في جملة تانية باستخدام nämlich.",
+      "example": "Ich möchte nach Wien reisen. Meine Schwester wohnt nämlich dort."
+    }
+  },
+  {
+    "words": ["der Kopf", "die Schmerzen", "sich ausruhen"],
+    "task": "Explain why your plans changed. Give a friend advice.",
+    "ar": "اشرح ليه خططك اتغيّرت وانصح صاحبك.",
+    "example": "Mein Kopf tut weh. Ich bleibe heute zu Hause. – Du solltest dich ausruhen.",
+    "title": "What hurts?",
+    "tip": "Make the verb agree with the body part. Say Mein Kopf tut weh but Meine Füße tun weh. Try the same switch with Hand and Hände.",
+    "tipAr": "صرّف الفعل حسب الجزء اللي بيوجعك. بنقول Mein Kopf tut weh لكن Meine Füße tun weh. جرّب مع Hand وHände.",
+    "question": "Meine Hände ___ weh.",
+    "answer": "tun",
+    "distractor": "tut",
+    "recall": {
+      "task": "Change the problem to sore feet. Explain why you can’t join the walk.",
+      "ar": "المرة دي رجليك الاتنين بيوجعوك. قول ليه مش هتقدر تخرج تتمشى.",
+      "example": "Meine Füße tun weh. Ich kann heute leider nicht mitkommen."
+    }
+  },
+  {
+    "words": ["die Haare", "freundlich", "früher"],
+    "task": "Describe a relative in an old photo and compare them with today.",
+    "ar": "اوصف قريبك في صورة قديمة وقارن شكله بدلوقتي.",
+    "example": "Früher hatte mein Bruder lange Haare. Jetzt sind sie kurz.",
+    "title": "Then and now",
+    "tip": "Use hatte with a feature someone had and war with an adjective. Compare Er hatte kurze Haare and Er war freundlich.",
+    "tipAr": "استخدم hatte مع حاجة كانت عند الشخص وwar مع صفة. قارن Er hatte kurze Haare وEr war freundlich.",
+    "question": "Früher ___ sie sehr freundlich.",
+    "answer": "war",
+    "distractor": "hatte",
+    "recall": {
+      "task": "Describe yourself then and now. Use war and hatte.",
+      "ar": "اوصف نفسك زمان ودلوقتي. استخدم war وhatte.",
+      "example": "Früher war ich klein und hatte kurze Haare. Heute bin ich groß und habe lange Haare."
+    }
+  },
+  {
+    "words": ["aufräumen", "der Müll", "spülen"],
+    "task": "Ask that relative to help at home. Split the chores.",
+    "ar": "اطلب من قريبك يساعد في البيت وقسّموا الشغل.",
+    "example": "Bring bitte den Müll raus! Ich spüle das Geschirr.",
+    "title": "A short request",
+    "tip": "Split the verb in a request to a friend. With rausbringen the command starts with Bring and the small word raus stays at the end.",
+    "tipAr": "افصل الفعل في الطلب من صاحبك. مع rausbringen ابدأ بـ Bring وسيب raus للآخر.",
+    "question": "___ bitte den Müll raus!",
+    "answer": "Bring",
+    "distractor": "Bringst",
+    "recall": {
+      "task": "Swap jobs. Ask a friend to set the table and say what you will do.",
+      "ar": "بدّلوا المهام. اطلب من صاحبك يجهّز السفرة وقول إنت هتعمل إيه.",
+      "example": "Deck bitte den Tisch! Ich bringe den Müll raus."
+    }
+  },
+  {
+    "words": ["dürfen", "müssen", "verboten"],
+    "task": "Explain a house rule. Distinguish an obligation from a prohibition.",
+    "ar": "اشرح قاعدة من قواعد البيت وفرّق بين الواجب والممنوع.",
+    "example": "Wir müssen die Küche sauber halten. Hier dürfen wir nicht rauchen.",
+    "title": "Forbidden or optional?",
+    "tip": "Nicht dürfen means something is forbidden. Nicht müssen means it is optional. Listen for the modal verb before translating nicht.",
+    "tipAr": "nicht dürfen يعني ممنوع وnicht müssen يعني مش لازم. ركّز في الفعل قبل ما تترجم nicht.",
+    "question": "Hier ist Parken verboten. Du ___ hier nicht parken.",
+    "answer": "darfst",
+    "distractor": "musst",
+    "recall": {
+      "task": "Tell your guest what is optional and what is forbidden.",
+      "ar": "قول لضيفك إيه اختياري وإيه ممنوع.",
+      "example": "Du musst nicht kochen. Aber du darfst hier nicht rauchen."
+    }
+  },
+  {
+    "words": ["das Kleid", "die Hose", "passen"],
+    "task": "Help a friend choose clothes. Compare price and fit.",
+    "ar": "ساعد صاحبك يختار هدوم وقارن السعر والمقاس.",
+    "example": "Die blaue Hose ist billiger als die schwarze. Sie passt mir auch besser.",
+    "title": "Compare two things",
+    "tip": "After a comparative use als. For equal items use so … wie. When shopping, practise saying which item fits better.",
+    "tipAr": "بعد صيغة المقارنة استخدم als. لو الاتنين زي بعض استخدم so … wie. جرّب تقول أنهي مقاس أنسب.",
+    "question": "Das Kleid ist schöner ___ die Hose.",
+    "answer": "als",
+    "distractor": "wie",
+    "recall": {
+      "task": "Two jackets cost the same. Say that, then explain which fits better.",
+      "ar": "الجاكيتين بنفس السعر. قول كده وبعدها وضّح أنهي واحد مقاسه أحسن.",
+      "example": "Die rote Jacke ist so teuer wie die blaue. Die blaue passt mir besser."
+    }
+  },
+  {
+    "words": ["der Regen", "der Norden", "sonnig"],
+    "task": "Use a forecast to decide what to wear and explain why.",
+    "ar": "استخدم النشرة عشان تختار هتلبس إيه وقول السبب.",
+    "example": "Im Norden regnet es. Ich nehme meine Jacke mit, denn es ist auch kalt.",
+    "title": "A reason to change plans",
+    "tip": "For weather, use es with a verb or with ist and an adjective. Compare Es regnet and Es ist sonnig. Add a reason using denn.",
+    "tipAr": "مع الطقس استخدم es مع فعل أو مع ist وصفة. قارن Es regnet وEs ist sonnig. زوّد سبب باستخدام denn.",
+    "question": "Heute ___ es im Norden.",
+    "answer": "regnet",
+    "distractor": "sonnig",
+    "recall": {
+      "task": "Change the forecast. Give the temperature and choose something for sunny weather.",
+      "ar": "غيّر توقعات الجو. قول درجة الحرارة واختار حاجة تناسب الشمس.",
+      "example": "Morgen ist es sonnig und es sind 25 Grad. Ich nehme meine Sonnenbrille mit."
+    }
+  },
+  {
+    "words": ["das Fest", "einladen", "der Geburtstag"],
+    "task": "Invite a friend. Include a date, time, directions and a plan for rain.",
+    "ar": "اعزم صاحبك وحدّد التاريخ والساعة والطريق وهتعملوا إيه لو مطرت.",
+    "example": "Am dritten Mai feiere ich um sechs im Park. Geh am Bahnhof nach links. Bei Regen feiern wir bei mir. Kommst du?",
+    "title": "When is the party?",
+    "tip": "Use am and the date ending for a specific day. Practise the irregular forms am ersten and am dritten. Use um before the time.",
+    "tipAr": "لمّا تحدد يوم استخدم am وخلي بالك من am ersten وam dritten. قبل الساعة استخدم um.",
+    "question": "Die Feier ist am ___ Mai.",
+    "answer": "dritten",
+    "distractor": "drei",
+    "recall": {
+      "task": "Reply to the invitation. Confirm the date and ask where to meet if it rains.",
+      "ar": "ردّ على الدعوة. أكّد التاريخ واسأل هتتقابلوا فين لو نزل مطر.",
+      "example": "Danke, ich komme gern! Am dritten Mai um sechs, richtig? Wo treffen wir uns bei Regen?"
+    }
+  }
+]

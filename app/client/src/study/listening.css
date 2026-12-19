@@ -1,0 +1,121 @@
+.listening-player {
+  display: grid;
+  gap: 12px;
+  min-width: 0;
+}
+.listening-player .timestamps {
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  color: var(--muted);
+}
+.listening-player .button--sm {
+  min-height: 36px;
+  padding: 6px 12px;
+}
+.audio-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  position: relative;
+}
+.audio-actions .button {
+  width: 40px;
+  height: 40px;
+}
+.audio-actions .button--primary {
+  width: 48px;
+  height: 48px;
+}
+.audio-actions .button:last-child {
+  position: absolute;
+  right: 0;
+}
+@media (max-width: 350px) {
+  .audio-actions {
+    justify-content: flex-start;
+  }
+}
+.loop-tools {
+  display: grid;
+  gap: 10px;
+}
+.repeat-toggle {
+  min-height: 38px;
+  padding: 6px 12px;
+  justify-self: center;
+  font-size: 13px;
+  height: auto;
+  flex-wrap: wrap;
+}
+.repeat-toggle[aria-pressed='true'] {
+  background: var(--green);
+  color: white;
+}
+.listening-player .select,
+.track-picker .select {
+  flex: 1;
+}
+.listening-player .select__value,
+.track-picker .select__value {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.listening-player .timestamps strong {
+  color: var(--green);
+}
+.voice-lab {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 12px;
+  background: var(--sand);
+  border-radius: 16px;
+}
+.voice-lab audio,
+.voice-lab small {
+  flex: 1 1 165px;
+  min-width: 0;
+}
+.voice-lab audio {
+  width: 100%;
+  height: 40px;
+}
+.studio-trigger {
+  min-height: 44px;
+}
+.transcript {
+  max-height: 300px;
+  overflow: auto;
+  position: relative;
+  overscroll-behavior: contain;
+  scroll-behavior: smooth;
+  scroll-padding-block: 45%;
+}
+.cue {
+  padding: 8px 6px;
+  display: flex;
+  gap: 9px;
+  align-items: center;
+  border-radius: 12px;
+}
+.cue[aria-current] {
+  background: var(--soft);
+  box-shadow: inset 3px 0 var(--green);
+}
+.cue span {
+  flex: 1;
+  overflow-wrap: anywhere;
+  line-height: 1.65;
+}
+.cue-play {
+  min-height: 40px;
+  display: flex;
+  align-items: center;
+  color: var(--green);
+  font-size: 12px;
+  gap: 4px;
+  font-variant-numeric: tabular-nums;
+}

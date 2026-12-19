@@ -1,0 +1,42 @@
+# Credentials and local tooling
+.env
+.env.*
+!.env.example
+*.session*
+*.agekey
+.venv/
+__pycache__/
+node_modules/
+.DS_Store
+tmp/
+
+# Course releases, source material and private recovery files
+.state/
+content/
+deploy/
+covers/
+research/
+library/
+files.csv
+BACKUP-MANIFEST.json
+/recovery/
+/runtime-*/
+*.age
+*.zip
+*.rar
+*.pdf
+*.mp3
+*.wav
+*.m4a
+*.docx
+*.srt
+*.xlsx
+*.mp4
+app/dist/
+test-results/
+playwright-report/
+lernweg-*.json
+*.sock
+
+# Original dialogue rendered from the authored Berlin scenes
+!app/client/src/assets/berlin/*.mp3

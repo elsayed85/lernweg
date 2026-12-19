@@ -1,0 +1,831 @@
+{
+  "a1-03": {
+    "listen": ["die Schwester", "der Bruder", "sprechen", "die Geschwister"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "19–26",
+      "goals": [
+        {
+          "en": "Name close family members and show relationships.",
+          "ar": "سمّي أفراد العيلة القريبين ووضّح صلتهم ببعض."
+        },
+        {
+          "en": "Use mein, meine, er and sie with the correct noun.",
+          "ar": "استخدم mein وmeine وer وsie مع الاسم الصح."
+        },
+        { "en": "Say which languages somebody speaks.", "ar": "قول الشخص بيتكلم أنهي لغات." }
+      ],
+      "careful": [
+        {
+          "de": "der Enkel",
+          "en": "This means grandson. The German word for ankle is der Knöchel.",
+          "ar": "دي معناها حفيد. الكاحل بالألماني der Knöchel."
+        },
+        {
+          "de": "die Geschwister",
+          "en": "This plural word means siblings. Use der Bruder or die Schwester for one person.",
+          "ar": "الكلمة دي جمع ومعناها الإخوات. لشخص واحد استخدم der Bruder أو die Schwester."
+        },
+        {
+          "de": "die Niederlande · aus den Niederlanden",
+          "en": "The country name is plural and keeps its article. After aus, use den Niederlanden.",
+          "ar": "اسم البلد جمع ومعاه أداة. بعد aus بنقول den Niederlanden."
+        }
+      ]
+    }
+  },
+  "a1-04": {
+    "listen": ["der Tisch", "die Lampe", "teuer", "billig"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "27–30",
+      "goals": [
+        {
+          "en": "Name furniture with its article and plural.",
+          "ar": "سمّي العفش مع الأداة والجمع."
+        },
+        { "en": "Ask and answer how much something costs.", "ar": "اسأل وجاوب الحاجة سعرها كام." },
+        { "en": "Replace a noun with er, sie or es.", "ar": "استبدل الاسم بـ er أو sie أو es." }
+      ],
+      "careful": [
+        {
+          "de": "billig",
+          "en": "Here billig means cheap or inexpensive. It does not mean appropriate.",
+          "ar": "هنا billig معناها رخيص، مش مناسب."
+        },
+        {
+          "de": "der Tisch → er · die Lampe → sie",
+          "en": "The pronoun follows the noun’s grammatical gender, not the object’s shape or owner.",
+          "ar": "الضمير بيتبع نوع الاسم النحوي، مش شكل الحاجة أو صاحبها."
+        },
+        {
+          "de": "80 Euro",
+          "en": "Say achtzig Euro without a plural ending on Euro after a number.",
+          "ar": "قول achtzig Euro من غير علامة جمع على Euro بعد الرقم."
+        }
+      ]
+    }
+  },
+  "a1-05": {
+    "listen": ["der Schlüssel", "rund", "das Holz", "das Feuerzeug"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "31–34",
+      "goals": [
+        {
+          "en": "Describe an object by colour, shape and material.",
+          "ar": "اوصف حاجة باللون والشكل والخامة."
+        },
+        {
+          "en": "Spell object names including umlauts and ß.",
+          "ar": "تهجّى أسماء الحاجات بما فيها الأوملاوت وß."
+        },
+        { "en": "Ask what an unfamiliar object is.", "ar": "اسأل عن حاجة مش عارف اسمها." }
+      ],
+      "careful": [
+        {
+          "de": "aus Holz · aus Metall",
+          "en": "Use aus before a material. A shape uses ist directly, as in Der Tisch ist rund.",
+          "ar": "استخدم aus قبل الخامة. مع الشكل استخدم ist مباشرة زي Der Tisch ist rund."
+        },
+        {
+          "de": "der Schlüssel",
+          "en": "Keep the umlaut when spelling and writing Schlüssel. The plural is Schlüssel too.",
+          "ar": "احتفظ بـ ü في تهجئة وكتابة Schlüssel. الجمع نفس الكلمة."
+        },
+        {
+          "de": "das Feuerzeug",
+          "en": "This is a lighter. Learn it as one compound word with the article das.",
+          "ar": "دي ولاعة. اتعلّمها كلمة مركبة واحدة ومعاها das."
+        }
+      ]
+    }
+  },
+  "a1-06": {
+    "listen": ["der Drucker", "die Rechnung", "brauchen", "das Stück"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "35–42",
+      "goals": [
+        {
+          "en": "Name office supplies and say what is available.",
+          "ar": "سمّي أدوات المكتب وقول إيه الموجود."
+        },
+        {
+          "en": "Ask for an item and understand a price or quantity.",
+          "ar": "اطلب حاجة وافهم السعر أو الكمية."
+        },
+        {
+          "en": "Use einen, eine and ein after brauchen.",
+          "ar": "استخدم einen وeine وein بعد brauchen."
+        }
+      ],
+      "careful": [
+        {
+          "de": "einen Drucker · eine Rechnung",
+          "en": "Brauchen takes an accusative object. Only the masculine article changes to einen here.",
+          "ar": "brauchen بياخد مفعول. أداة المذكر بس هي اللي بتتغير هنا لـ einen."
+        },
+        {
+          "de": "die Rechnung",
+          "en": "This can mean an invoice or the bill you ask for in a café.",
+          "ar": "دي ممكن تكون فاتورة أو الحساب اللي بتطلبه في الكافيه."
+        },
+        {
+          "de": "zwei Stück",
+          "en": "After a number, Stück commonly stays unchanged in this quantity expression.",
+          "ar": "بعد الرقم Stück غالبًا بتفضل زي ما هي في تعبير الكمية ده."
+        }
+      ]
+    }
+  },
+  "a1-07": {
+    "listen": ["schwimmen", "manchmal", "können", "backen"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "43–46",
+      "goals": [
+        {
+          "en": "Talk about hobbies and how often you do them.",
+          "ar": "اتكلم عن هواياتك وبتعملها كل قد إيه."
+        },
+        { "en": "Say what you can and cannot do.", "ar": "قول إيه اللي تعرف واللي متعرفش تعمله." },
+        {
+          "en": "Put the second verb at the end after können.",
+          "ar": "حط الفعل التاني في الآخر بعد können."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Ich kann gut tanzen.",
+          "en": "Conjugate können and keep the activity as an infinitive at the end.",
+          "ar": "صرّف können وخلي فعل النشاط في المصدر في الآخر."
+        },
+        {
+          "de": "Lieblings-",
+          "en": "This is used as the first part of a compound, as in Lieblingssport or Lieblingsfilm.",
+          "ar": "دي بتيجي أول كلمة مركبة زي Lieblingssport أو Lieblingsfilm."
+        },
+        {
+          "de": "Arbeitsbuch Seite 56",
+          "en": "The printed page is missing from the scan. Use the linked replacement practice and check its answer separately.",
+          "ar": "الصفحة المطبوعة 56 ناقصة من السكان. استخدم التدريب البديل وراجع إجابته لوحدها."
+        }
+      ]
+    }
+  },
+  "a1-08": {
+    "listen": ["der Abend", "morgen", "sich treffen", "das Konzert"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "47–50",
+      "goals": [
+        { "en": "Invite somebody and react to an invitation.", "ar": "اعزم حد ورد على الدعوة." },
+        { "en": "Agree on a day and an exact time.", "ar": "اتفق على يوم وساعة محددة." },
+        {
+          "en": "Reschedule when the first suggestion does not work.",
+          "ar": "غيّر المعاد لما الاقتراح الأول مينفعش."
+        }
+      ],
+      "careful": [
+        {
+          "de": "morgen · der Morgen",
+          "en": "Lowercase morgen means tomorrow. The noun der Morgen means the morning.",
+          "ar": "morgen بحرف صغير معناها بكرة. der Morgen معناها الصبح."
+        },
+        {
+          "de": "am Freitag · um acht Uhr",
+          "en": "Use am with days and parts of the day, and um with an exact clock time.",
+          "ar": "استخدم am مع الأيام وأجزاء اليوم، وum مع الساعة المحددة."
+        },
+        {
+          "de": "sich treffen",
+          "en": "Use the matching reflexive pronoun, as in Wir treffen uns and Ich treffe mich.",
+          "ar": "استخدم الضمير الانعكاسي المناسب زي Wir treffen uns وIch treffe mich."
+        }
+      ]
+    }
+  },
+  "a1-09": {
+    "listen": ["das Brot", "das Getränk", "bestellen", "das Labskaus"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "51–58",
+      "goals": [
+        {
+          "en": "Read a menu and identify food and drinks.",
+          "ar": "اقرأ المنيو وميّز الأكل والمشروبات."
+        },
+        {
+          "en": "Order politely for yourself and another person.",
+          "ar": "اطلب بأدب لنفسك ولشخص تاني."
+        },
+        { "en": "Ask for the bill and respond to a server.", "ar": "اطلب الحساب ورد على الجرسون." }
+      ],
+      "careful": [
+        {
+          "de": "einen Tee · eine Suppe · ein Brötchen",
+          "en": "The accusative changes the masculine article. Feminine and neuter keep eine and ein here.",
+          "ar": "المفعول بيغيّر أداة المذكر. المؤنث والمحايد بيفضلوا eine وein هنا."
+        },
+        {
+          "de": "das Labskaus",
+          "en": "Labskaus is a northern German dish, and the noun is neuter with das.",
+          "ar": "Labskaus أكلة من شمال ألمانيا والاسم محايد ومعاه das."
+        },
+        {
+          "de": "Die Rechnung, bitte.",
+          "en": "Use this fixed polite request when you want to pay.",
+          "ar": "استخدم الطلب المهذب الثابت ده لما تحب تدفع."
+        }
+      ]
+    }
+  },
+  "a1-10": {
+    "listen": ["der Bahnhof", "abfahren", "umsteigen", "ankommen"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "59–62",
+      "goals": [
+        {
+          "en": "Read a departure board and find a platform.",
+          "ar": "اقرأ لوحة المواعيد واعرف الرصيف."
+        },
+        {
+          "en": "Ask when a train leaves, arrives or requires a change.",
+          "ar": "اسأل القطر بيتحرك أو يوصل إمتى وهل هتغيّر."
+        },
+        {
+          "en": "Explain a delay and recover a missed connection.",
+          "ar": "اشرح التأخير وتصرّف لو فاتك القطر."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Der Zug fährt ab. · Der Zug kommt an.",
+          "en": "The separated prefix carries the direction. Listen for ab or an at the end.",
+          "ar": "الجزء المنفصل بيحدد الاتجاه. اسمع ab أو an في آخر الجملة."
+        },
+        {
+          "de": "von Gleis zwei",
+          "en": "Use von with the platform a train departs from.",
+          "ar": "استخدم von مع الرصيف اللي القطر بيتحرك منه."
+        },
+        {
+          "de": "Wie viel Verspätung?",
+          "en": "Ask for the amount of delay. The automatic transcript is unverified, so compare it with the recording and printed transcript.",
+          "ar": "اسأل عن مدة التأخير. التفريغ التلقائي مش متراجع، فقارنه بالتسجيل والنص المطبوع."
+        }
+      ]
+    }
+  },
+  "a1-11": {
+    "listen": ["gestern", "aufräumen", "einkaufen", "denken"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "63–66",
+      "goals": [
+        {
+          "en": "Say what you did yesterday in a clear order.",
+          "ar": "احكي عملت إيه امبارح بترتيب واضح."
+        },
+        {
+          "en": "Build the perfect tense with haben and a participle.",
+          "ar": "كوّن الماضي بـ haben والتصريف التالت."
+        },
+        {
+          "en": "Use separable verbs correctly in the participle.",
+          "ar": "استخدم الأفعال المنفصلة صح في التصريف التالت."
+        }
+      ],
+      "careful": [
+        {
+          "de": "eingekauft · aufgeräumt",
+          "en": "Put ge after the separable prefix, then keep the participle at the end of the sentence.",
+          "ar": "حط ge بعد الجزء المنفصل وخلي التصريف التالت في آخر الجملة."
+        },
+        {
+          "de": "gestern",
+          "en": "This means yesterday. It usually sets the time once, then the following actions can use dann.",
+          "ar": "دي معناها امبارح. قول الوقت مرة وبعدها ممكن ترتب الأفعال بـ dann."
+        },
+        {
+          "de": "Arbeitsbuch Seite 87",
+          "en": "The printed page is missing from the scan. Use the linked replacement and verify its solution separately.",
+          "ar": "الصفحة المطبوعة 87 ناقصة من السكان. استخدم البديل وراجع حله لوحده."
+        }
+      ]
+    }
+  },
+  "a1-12": {
+    "listen": ["der Frühling", "die Reise", "anfangen", "besichtigen"],
+    "guide": {
+      "id": "1fb35014ffc2b1ced8a4",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "67–74",
+      "goals": [
+        {
+          "en": "Name seasons and place an event in the past.",
+          "ar": "سمّي الفصول وحدد حدث حصل في الماضي."
+        },
+        {
+          "en": "Choose haben or sein in the perfect tense.",
+          "ar": "اختار haben أو sein في الماضي."
+        },
+        {
+          "en": "Tell a short journey story with a beginning and end.",
+          "ar": "احكي رحلة قصيرة ليها بداية ونهاية."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Ich bin gefahren. · Ich habe besucht.",
+          "en": "Use sein for the journey to a destination and haben for an activity such as visiting.",
+          "ar": "استخدم sein للرحلة لمكان وhaben لنشاط زي الزيارة."
+        },
+        {
+          "de": "letztes Jahr",
+          "en": "Use the whole time phrase without an article to mean last year.",
+          "ar": "استخدم التعبير كامل من غير أداة عشان تقول السنة اللي فاتت."
+        },
+        {
+          "de": "das Verkehrsnetz",
+          "en": "This means the transport network, not one individual vehicle or route.",
+          "ar": "دي معناها شبكة المواصلات، مش وسيلة أو خط واحد."
+        }
+      ]
+    }
+  },
+  "a1-13": {
+    "listen": ["geradeaus", "links", "die Kreuzung", "abbiegen"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "11–14",
+      "goals": [
+        {
+          "en": "Ask for a route and identify the destination.",
+          "ar": "اسأل عن الطريق وحدد المكان المطلوب."
+        },
+        {
+          "en": "Give ordered directions using landmarks.",
+          "ar": "اوصف الطريق بالترتيب وباستخدام علامات واضحة."
+        },
+        {
+          "en": "Draw a route and check left and right from the traveller’s view.",
+          "ar": "ارسم الطريق وراجع اليمين والشمال من اتجاه الشخص اللي ماشي."
+        }
+      ],
+      "careful": [
+        {
+          "de": "an der Kreuzung · nach links",
+          "en": "An der Kreuzung gives the place where you turn. Nach links gives the direction.",
+          "ar": "an der Kreuzung بتحدد مكان اللفة وnach links بتحدد الاتجاه."
+        },
+        {
+          "de": "Gehen Sie geradeaus.",
+          "en": "Use the formal imperative with Sie when asking or guiding an unfamiliar adult.",
+          "ar": "استخدم الأمر الرسمي مع Sie لما تسأل أو توجّه شخص متعرفوش."
+        },
+        {
+          "de": "in der Nähe",
+          "en": "This fixed phrase means nearby or in the vicinity and takes the dative.",
+          "ar": "التعبير الثابت ده معناه قريب أو في المنطقة وبياخد الداتيف."
+        }
+      ]
+    }
+  },
+  "a1-14": {
+    "listen": ["die Wohnung", "das Zimmer", "neben", "das Erdgeschoss"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "15–18",
+      "goals": [
+        {
+          "en": "Name rooms, floors and important furniture.",
+          "ar": "سمّي الأوض والمداخل والأدوار والعفش المهم."
+        },
+        {
+          "en": "Describe where objects are in a room.",
+          "ar": "اوصف الحاجات موجودة فين في الأوضة."
+        },
+        {
+          "en": "Understand a simple flat plan and find a lost object.",
+          "ar": "افهم رسم شقة بسيط ودور على حاجة ضايعة."
+        }
+      ],
+      "careful": [
+        {
+          "de": "neben der Tür · neben dem Fenster",
+          "en": "A fixed position after neben uses the dative. The article changes with the noun.",
+          "ar": "المكان الثابت بعد neben بياخد الداتيف، والأداة بتتغير حسب الاسم."
+        },
+        {
+          "de": "der erste Stock · das Erdgeschoss",
+          "en": "In Germany, the first floor is above the ground floor.",
+          "ar": "في ألمانيا der erste Stock فوق الدور الأرضي das Erdgeschoss."
+        },
+        {
+          "de": "Autos · Ottos",
+          "en": "The automatic text may confuse these sounds. Use the printed transcript and the recording before saving a word.",
+          "ar": "التفريغ التلقائي ممكن يلخبط بين الصوتين. راجع النص المطبوع والتسجيل قبل حفظ كلمة."
+        }
+      ]
+    }
+  },
+  "a1-15": {
+    "listen": ["die Stadt", "der Park", "die Nähe", "beliebt"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "19–26",
+      "goals": [
+        {
+          "en": "Describe useful places in a neighbourhood.",
+          "ar": "اوصف الأماكن المهمة في المنطقة."
+        },
+        {
+          "en": "Say what exists nearby with es gibt.",
+          "ar": "قول إيه الموجود قريب باستخدام es gibt."
+        },
+        {
+          "en": "Suggest a meeting place and explain why.",
+          "ar": "اقترح مكان للمقابلة وقول السبب."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Es gibt einen Park.",
+          "en": "Es gibt takes an accusative object. A masculine noun uses einen.",
+          "ar": "es gibt بياخد مفعول، والاسم المذكر بياخد einen."
+        },
+        {
+          "de": "in der Nähe",
+          "en": "Use this phrase for something nearby. Add von when you name the reference place.",
+          "ar": "استخدم التعبير ده للحاجة القريبة، وزوّد von لما تقول قريبة من إيه."
+        },
+        {
+          "de": "nämlich",
+          "en": "Nämlich introduces the reason in a main clause and does not send the verb to the end.",
+          "ar": "nämlich بتدخل السبب في جملة عادية ومبتبعتش الفعل للآخر."
+        }
+      ]
+    }
+  },
+  "a1-16": {
+    "listen": ["die Dusche", "kaputt", "helfen", "der Aufzug"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "27–30",
+      "goals": [
+        {
+          "en": "Report a problem in a hotel room precisely.",
+          "ar": "بلّغ عن مشكلة في أوضة الفندق بدقة."
+        },
+        { "en": "Ask hotel staff for help politely.", "ar": "اطلب المساعدة من موظف الفندق بأدب." },
+        {
+          "en": "Respond to a request and agree on the next action.",
+          "ar": "رد على الطلب واتفق على الخطوة الجاية."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Könnten Sie mir helfen?",
+          "en": "Use the polite conditional with hotel staff. The person receiving help is in the dative.",
+          "ar": "استخدم صيغة الطلب المهذبة مع موظف الفندق. الشخص اللي بياخد المساعدة في الداتيف."
+        },
+        {
+          "de": "mir · uns",
+          "en": "Use mir for one speaker and uns when asking for help for a group.",
+          "ar": "استخدم mir لشخص واحد وuns لما تطلب مساعدة للمجموعة."
+        },
+        {
+          "de": "der Föhn",
+          "en": "Keep the umlaut and article in the headword. The plural is Föhne.",
+          "ar": "احتفظ بالأوملاوت والأداة في الكلمة. الجمع Föhne."
+        }
+      ]
+    }
+  },
+  "a1-17": {
+    "listen": ["der Wunsch", "reisen", "heiraten", "anmelden"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "31–34",
+      "goals": [
+        { "en": "Talk about wishes and future plans.", "ar": "اتكلم عن الأمنيات والخطط الجاية." },
+        {
+          "en": "Give a reason with denn or nämlich.",
+          "ar": "قول السبب باستخدام denn أو nämlich."
+        },
+        {
+          "en": "Distinguish a wish from a firm intention.",
+          "ar": "فرّق بين الأمنية والنية الأكيدة."
+        }
+      ],
+      "careful": [
+        {
+          "de": "ich möchte · ich will",
+          "en": "Möchte expresses a wish politely. Will usually sounds like a firm intention.",
+          "ar": "möchte بتعبّر عن أمنية بأدب. will غالبًا نية أقوى وأكيدة."
+        },
+        {
+          "de": "denn ich habe Urlaub",
+          "en": "After denn, keep the normal subject-verb order of a main clause.",
+          "ar": "بعد denn خليك في ترتيب الفاعل والفعل العادي بتاع الجملة الرئيسية."
+        },
+        {
+          "de": "heiraten · verheiraten",
+          "en": "Heiraten means to get married. Verheiraten means to marry another person off.",
+          "ar": "heiraten معناها يتجوّز. verheiraten معناها يجوّز حد لحد."
+        }
+      ]
+    }
+  },
+  "a1-18": {
+    "listen": ["der Kopf", "die Schmerzen", "sich ausruhen", "das Bein"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "35–42",
+      "goals": [
+        { "en": "Name body parts and describe pain.", "ar": "سمّي أجزاء الجسم ووصف الوجع." },
+        {
+          "en": "Understand simple advice from a doctor or friend.",
+          "ar": "افهم نصيحة بسيطة من دكتور أو صاحب."
+        },
+        {
+          "en": "Cancel a plan and explain the health reason.",
+          "ar": "الغي خطة واشرح السبب الصحي."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Mein Kopf tut weh. · Meine Füße tun weh.",
+          "en": "Make the verb agree with the singular or plural body part.",
+          "ar": "صرّف الفعل حسب جزء الجسم مفرد ولا جمع."
+        },
+        {
+          "de": "sich ausruhen",
+          "en": "Use the matching reflexive pronoun, as in Ruh dich aus and Ich ruhe mich aus.",
+          "ar": "استخدم الضمير الانعكاسي المناسب زي Ruh dich aus وIch ruhe mich aus."
+        },
+        {
+          "de": "die Schmerzen",
+          "en": "This is commonly plural when talking about aches or pain. Name the location with im or in der.",
+          "ar": "الكلمة غالبًا جمع لما تتكلم عن آلام. حدد المكان بـ im أو in der."
+        }
+      ]
+    }
+  },
+  "a1-19": {
+    "listen": ["die Haare", "freundlich", "früher", "der Bart"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "43–46",
+      "goals": [
+        { "en": "Describe appearance and personality.", "ar": "اوصف الشكل والشخصية." },
+        { "en": "Compare a person in the past and today.", "ar": "قارن الشخص زمان ودلوقتي." },
+        { "en": "Choose war or hatte for the description.", "ar": "اختار war أو hatte في الوصف." }
+      ],
+      "careful": [
+        {
+          "de": "Er war freundlich. · Er hatte lange Haare.",
+          "en": "Use war with an adjective and hatte with a feature or possession.",
+          "ar": "استخدم war مع الصفة وhatte مع حاجة الشخص كان عنده."
+        },
+        {
+          "de": "die Haare",
+          "en": "German normally uses the plural Haare for the hair on someone’s head.",
+          "ar": "الألماني غالبًا بيستخدم الجمع Haare لشعر الرأس."
+        },
+        {
+          "de": "sich beschweren",
+          "en": "This means to complain. It is reflexive and is followed by über for the subject of the complaint.",
+          "ar": "معناها يشتكي. الفعل انعكاسي وبعده über للحاجة اللي بيشتكي منها."
+        }
+      ]
+    }
+  },
+  "a1-20": {
+    "listen": ["aufräumen", "der Müll", "spülen", "abwaschen"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "47–50",
+      "goals": [
+        { "en": "Name common household jobs.", "ar": "سمّي شغل البيت المعتاد." },
+        {
+          "en": "Ask a friend to do a task with a clear command.",
+          "ar": "اطلب من صاحبك يعمل مهمة بأمر واضح."
+        },
+        {
+          "en": "Split chores and report what is finished.",
+          "ar": "قسّموا المهام وقولوا إيه اللي خلص."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Bring den Müll raus!",
+          "en": "In a friendly command, the separable prefix stays at the end.",
+          "ar": "في الأمر لصاحبك الجزء المنفصل بيفضل في الآخر."
+        },
+        {
+          "de": "den Tisch decken",
+          "en": "This fixed phrase means to set the table, not to cover it with a lid.",
+          "ar": "التعبير الثابت ده معناه يجهّز السفرة، مش يغطيها بغطاء."
+        },
+        {
+          "de": "das Geschirr spülen",
+          "en": "Use spülen for washing dishes. Abwaschen is also common for washing them up.",
+          "ar": "استخدم spülen لغسيل المواعين. abwaschen كمان شائعة لنفس المعنى."
+        }
+      ]
+    }
+  },
+  "a1-21": {
+    "listen": ["dürfen", "müssen", "verboten", "die Leine"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "51–58",
+      "goals": [
+        {
+          "en": "Understand signs, rules and permissions.",
+          "ar": "افهم اللافتات والقواعد والحاجات المسموحة."
+        },
+        {
+          "en": "Explain what is required, optional or forbidden.",
+          "ar": "اشرح إيه لازم وإيه اختياري وإيه ممنوع."
+        },
+        { "en": "Give a guest a short set of house rules.", "ar": "قول لضيفك شوية قواعد للبيت." }
+      ],
+      "careful": [
+        {
+          "de": "nicht dürfen",
+          "en": "This means must not or not allowed. It expresses a prohibition.",
+          "ar": "دي معناها ممنوع أو مش مسموح وبتعبّر عن حظر."
+        },
+        {
+          "de": "nicht müssen",
+          "en": "This means do not have to. The action is optional, not forbidden.",
+          "ar": "دي معناها مش لازم. الفعل اختياري ومش ممنوع."
+        },
+        {
+          "de": "Der Hund muss an die Leine.",
+          "en": "An die Leine describes putting or keeping the dog on a leash in this rule.",
+          "ar": "an die Leine هنا معناها الكلب لازم يتحط أو يفضل مربوط بالسلسلة."
+        }
+      ]
+    }
+  },
+  "a1-22": {
+    "listen": ["das Kleid", "die Hose", "passen", "das Hemd"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "59–62",
+      "goals": [
+        {
+          "en": "Name clothes and describe colour, price and size.",
+          "ar": "سمّي اللبس ووصف اللون والسعر والمقاس."
+        },
+        {
+          "en": "Compare two items with comparative adjectives.",
+          "ar": "قارن بين حاجتين بصفة المقارنة."
+        },
+        {
+          "en": "Say which item fits or suits somebody better.",
+          "ar": "قول أنهي حاجة مقاسها أو شكلها أنسب لحد."
+        }
+      ],
+      "careful": [
+        {
+          "de": "billiger als",
+          "en": "Use als after a comparative. Use so ... wie when two items are equal.",
+          "ar": "استخدم als بعد المقارنة. استخدم so ... wie لما الحاجتين متساويين."
+        },
+        {
+          "de": "Das Kleid passt mir.",
+          "en": "The person an item fits is in the dative, as in mir, dir or Ihnen.",
+          "ar": "الشخص اللي الحاجة مقاسه بياخد الداتيف زي mir أو dir أو Ihnen."
+        },
+        {
+          "de": "die Hose",
+          "en": "Hose is grammatically singular in German even when English uses the plural trousers.",
+          "ar": "Hose مفرد نحويًا في الألماني حتى لو الإنجليزي بيستخدم trousers جمع."
+        }
+      ]
+    }
+  },
+  "a1-23": {
+    "listen": ["der Regen", "der Norden", "sonnig", "bewölkt"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "63–66",
+      "goals": [
+        {
+          "en": "Understand a forecast by region and temperature.",
+          "ar": "افهم توقع الجو حسب المنطقة والحرارة."
+        },
+        { "en": "Describe weather with a verb or adjective.", "ar": "اوصف الجو بفعل أو صفة." },
+        {
+          "en": "Choose clothing and give a weather reason.",
+          "ar": "اختار لبس مناسب وقول السبب من الجو."
+        }
+      ],
+      "careful": [
+        {
+          "de": "Es regnet. · Es ist sonnig.",
+          "en": "Use es directly with a weather verb, and use ist before an adjective.",
+          "ar": "استخدم es مباشرة مع فعل الجو، واستخدم ist قبل الصفة."
+        },
+        {
+          "de": "zwanzig Grad",
+          "en": "The headword is der Grad, but after a number the common temperature expression has no plural ending.",
+          "ar": "الكلمة الأساسية der Grad، لكن بعد الرقم تعبير الحرارة العادي من غير علامة جمع."
+        },
+        {
+          "de": "im Norden",
+          "en": "Use im with a region such as Norden, Süden, Osten or Westen.",
+          "ar": "استخدم im مع منطقة زي Norden أو Süden أو Osten أو Westen."
+        }
+      ]
+    }
+  },
+  "a1-24": {
+    "listen": ["das Fest", "einladen", "der Geburtstag", "das Feuerwerk"],
+    "guide": {
+      "id": "c56e038eb81e9ac10ab2",
+      "label": "Coursebook",
+      "labelAr": "كتاب الدرس",
+      "pages": "67–74",
+      "goals": [
+        {
+          "en": "Write an invitation with date, time and place.",
+          "ar": "اكتب دعوة فيها التاريخ والساعة والمكان."
+        },
+        {
+          "en": "Give simple directions and a plan for bad weather.",
+          "ar": "اوصف الطريق ببساطة وحط خطة لو الجو وحش."
+        },
+        {
+          "en": "Accept or decline and confirm the important details.",
+          "ar": "وافق أو اعتذر وأكّد التفاصيل المهمة."
+        }
+      ],
+      "careful": [
+        {
+          "de": "am ersten · am dritten Mai",
+          "en": "Dates after am use the dative ordinal ending. Ersten and dritten are irregular forms.",
+          "ar": "التاريخ بعد am بياخد نهاية العدد الترتيبي في الداتيف. ersten وdritten شكلين غير منتظمين."
+        },
+        {
+          "de": "jemanden einladen",
+          "en": "Einladen is separable. Say Ich lade dich ein and use an accusative person.",
+          "ar": "einladen فعل منفصل. قول Ich lade dich ein والشخص بياخد الأكوزاتيف."
+        },
+        {
+          "de": "bei Regen",
+          "en": "Use bei Regen for the condition if it rains, then give the alternative place in a full clause.",
+          "ar": "استخدم bei Regen بمعنى لو نزل مطر وبعدها قول المكان البديل في جملة كاملة."
+        }
+      ]
+    }
+  }
+}

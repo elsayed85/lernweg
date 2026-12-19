@@ -135,6 +135,24 @@
 }
 .dark .button.language {
   border-color: var(--field-border);
+  color: var(--ink);
+  background: #242931;
+}
+.dark .tool-cluster {
+  border-color: var(--line);
+  background: #171a1f;
+}
+.dark .account-avatar {
+  border-color: #171a1f;
+}
+.dark .account-chevron {
+  border-color: var(--line);
+  color: var(--muted);
+  background: #171a1f;
+}
+.dark .account-trigger:hover,
+.dark .account-trigger[data-pressed] {
+  background: #242931;
 }
 .dark .activity + .activity {
   border-color: var(--line);

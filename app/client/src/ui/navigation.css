@@ -58,33 +58,93 @@ main.wrap {
   font-weight: 680;
 }
 .tools {
-  gap: 4px;
+  gap: 7px;
+  min-width: 0;
 }
-.account-avatar {
-  width: 34px;
-  height: 34px;
-  margin-inline-start: 4px;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  object-fit: cover;
-}
-.account-signout {
-  display: none;
-}
-.tools:hover .account-signout,
-.tools:focus-within .account-signout {
+.tool-cluster {
   display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid color-mix(in srgb, var(--line) 82%, transparent);
+  border-radius: 15px;
+  background: color-mix(in srgb, var(--sand) 72%, white);
+}
+.tools .icon-button,
+.account-trigger {
+  width: 38px;
+  height: 38px;
+  min-width: 38px;
+  border-radius: 12px;
 }
 .tools .icon-button {
+  justify-content: center;
   color: #295146;
 }
+.account-trigger {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 0;
+  color: var(--muted);
+  background: transparent;
+  cursor: pointer;
+}
+.account-trigger:hover,
+.account-trigger[data-pressed] {
+  background: var(--soft);
+}
+.account-avatar {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 2px solid white;
+  border-radius: 50%;
+  object-fit: cover;
+  box-shadow: 0 0 0 1px var(--line);
+}
+.account-avatar--fallback {
+  color: var(--green);
+  background: var(--soft);
+}
+.account-chevron {
+  position: absolute;
+  inset-inline-end: -4px;
+  bottom: -1px;
+  padding: 2px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--muted);
+  background: white;
+}
+.account-popover {
+  min-width: 220px;
+}
+.account-identity {
+  display: grid;
+  min-width: 0;
+}
+.account-identity strong,
+.account-identity small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.account-identity small {
+  color: var(--muted);
+  font-weight: 450;
+}
 .button.language {
+  min-width: auto;
+  min-height: 38px;
   color: var(--green);
   font-weight: 650;
-  font-size: 14px;
-  padding-inline: 13px;
-  margin-inline-start: 6px;
-  border-color: #c6dbd1;
+  font-size: 13px;
+  padding-inline: 10px;
+  border-radius: 12px;
+  background: var(--soft);
 }
 .page-title {
   margin-bottom: 22px;
@@ -130,12 +190,24 @@ main.wrap {
     width: 31px;
   }
   .tools {
-    gap: 0;
+    gap: 4px;
   }
   .button.language {
-    margin-inline-start: 2px;
-    padding-inline: 10px;
-    font-size: 13px;
+    padding-inline: 8px;
+    font-size: 12px;
+  }
+}
+@media (max-width: 680px) {
+  .tool-cluster .icon-button:nth-child(2) {
+    display: none;
+  }
+  .tools {
+    gap: 3px;
+  }
+  .tools .icon-button,
+  .account-trigger {
+    width: 36px;
+    min-width: 36px;
   }
 }
 @media (max-width: 360px) {

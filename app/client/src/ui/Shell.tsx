@@ -1,7 +1,7 @@
 import { Commands } from '../explore/Commands'
 import { PlannerProvider } from '../explore/Planner'
 import '../explore/tools.css'
-import { Button } from '@heroui/react'
+import { Button, Dropdown, Tooltip } from '@heroui/react'
 import { useEffect, useLayoutEffect, useState, type ReactNode } from 'react'
 import { Link, useLocation } from 'react-router-dom'
 import {
@@ -17,17 +17,20 @@ import {
   Sun,
   Moon,
   LogOut,
+  ChevronDown,
+  UserRound,
 } from 'lucide-react'
 import logo from '../../icon.svg'
 import { useStudy } from './context'
 import './navigation.css'
 import { signOut } from '../auth/session'
+import { IconAction } from './IconAction'
 
 export function Language() {
   const { rtl, switchLanguage } = useStudy()
   return (
     <Button
-      variant="outline"
+      variant="ghost"
       className="language"
       lang={rtl ? 'en' : 'ar-EG'}
       onPress={switchLanguage}
@@ -116,52 +119,70 @@ export function Shell({ children }: { children: ReactNode }) {
               ))}
             </nav>
             <div className="tools">
-              <button
-                className="icon-button"
-                title={t('Quick actions', 'اختصارات') + ' (⌘ / Ctrl + K)'}
-                aria-keyshortcuts="Meta+k Control+k"
-                aria-label={t('Quick actions', 'اختصارات')}
-                onClick={() => setCommands(true)}
-              >
-                <Search size={19} />
-              </button>
-              <button
-                className="icon-button"
-                aria-label={focus.title}
-                title={focus.title}
-                onClick={focus.run}
-              >
-                <Maximize size={18} />
-              </button>
-              <button
-                className="icon-button"
-                aria-label={theme.title}
-                title={theme.title}
-                onClick={theme.run}
-              >
-                {night ? <Sun size={19} /> : <Moon size={19} />}
-              </button>
-              <Link className="icon-button" to="/settings" aria-label={t('Settings', 'الإعدادات')}>
-                <Settings size={19} />
-              </Link>
-              {user.picture && (
-                <img
-                  className="account-avatar"
-                  src={user.picture}
-                  alt={user.name || user.login || t('Account')}
-                  title={user.name || user.login}
-                  referrerPolicy="no-referrer"
-                />
-              )}
-              <button
-                className="icon-button account-signout"
-                aria-label={t('Sign out', 'تسجيل الخروج')}
-                title={t('Sign out', 'تسجيل الخروج')}
-                onClick={() => void signOut()}
-              >
-                <LogOut size={18} />
-              </button>
+              <div className="tool-cluster">
+                <IconAction
+                  className="icon-button"
+                  label={t('Quick actions', 'اختصارات') + ' (⌘ / Ctrl + K)'}
+                  onPress={() => setCommands(true)}
+                >
+                  <Search size={19} />
+                </IconAction>
+                <IconAction className="icon-button" label={focus.title} onPress={focus.run}>
+                  <Maximize size={18} />
+                </IconAction>
+                <IconAction className="icon-button" label={theme.title} onPress={theme.run}>
+                  {night ? <Sun size={19} /> : <Moon size={19} />}
+                </IconAction>
+              </div>
+              <Tooltip delay={450}>
+                <Link
+                  className="icon-button"
+                  to="/settings"
+                  aria-label={t('Settings', 'الإعدادات')}
+                >
+                  <Settings size={19} />
+                </Link>
+                <Tooltip.Content>{t('Settings', 'الإعدادات')}</Tooltip.Content>
+              </Tooltip>
               <Language />
+              <Dropdown>
+                <Dropdown.Trigger
+                  className="account-trigger"
+                  aria-label={t('Account menu', 'قائمة الحساب')}
+                >
+                  {user.picture ? (
+                    <img
+                      className="account-avatar"
+                      src={user.picture}
+                      alt=""
+                      referrerPolicy="no-referrer"
+                    />
+                  ) : (
+                    <span className="account-avatar account-avatar--fallback">
+                      <UserRound size={18} />
+                    </span>
+                  )}
+                  <ChevronDown className="account-chevron" size={14} />
+                </Dropdown.Trigger>
+                <Dropdown.Popover placement="bottom end" className="account-popover">
+                  <Dropdown.Menu aria-label={t('Account menu', 'قائمة الحساب')}>
+                    <Dropdown.Item id="identity" isDisabled textValue={user.name || user.login}>
+                      <span className="account-identity">
+                        <strong>{user.name || user.login}</strong>
+                        <small>{user.login}</small>
+                      </span>
+                    </Dropdown.Item>
+                    <Dropdown.Item
+                      id="signout"
+                      textValue={t('Sign out', 'تسجيل الخروج')}
+                      onAction={() => void signOut()}
+                    >
+                      <LogOut size={17} />
+                      {t('Sign out', 'تسجيل الخروج')}
+                    </Dropdown.Item>
+                  </Dropdown.Menu>
+                </Dropdown.Popover>
+              </Dropdown>
             </div>
           </div>
         </header>
